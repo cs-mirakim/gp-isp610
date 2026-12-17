@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polam Cinema — ENT600 Pitching Deck</title>
+  <meta name="description" content="ENT600 Technology Entrepreneurship Pitching Deck for Polam Cinema, a third-party cinema ticket booking platform with Ads and Trailers Time, Live Crowd Meter, and 3D Seat View." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true">
+    <div id="progressFill" class="progress-fill"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="brand-lockup">
+      <div class="brand-name">
+        <span class="brand-polam">Polam</span>
+        <span class="brand-cinema">CINEMA</span>
+      </div>
+      <span class="course-meta">ENT600 · Technology Entrepreneurship · Group Pitching</span>
+    </div>
+
+    <div class="topbar-controls">
+      <button id="scriptBtn" class="ctrl-btn" type="button" aria-expanded="false" aria-controls="scriptDrawer" aria-label="Toggle notes">S</button>
+      <button id="exportPdfBtn" class="ctrl-btn" type="button" title="Export all 7 slides as a clean 16:9 PDF">Export PDF</button>
+      <button id="timerBtn" class="ctrl-btn" type="button" title="Click to start or pause 5-minute pitch timer; double-click to reset">Timer 5:00</button>
+      <button id="fullscreenBtn" class="ctrl-btn" type="button" title="Toggle fullscreen (F)">Fullscreen</button>
+      <div id="slideCounter" class="slide-counter" aria-live="polite">01 <span>/ 07</span></div>
+    </div>
+  </header>
+
+  <main class="deck" role="region" aria-label="Polam Cinema Pitching Deck">
+
+    <!-- SLIDE 1: COVER & TEAM INTRODUCTION -->
+    <section class="slide active" data-slide="1" aria-label="Slide 1: Introduction and Team">
+      <div class="slide-inner">
+        <div class="cover-header">
+          <div>
+            <div class="section-kicker">01 / INTRODUCTION</div>
+            <div class="cover-wordmark">
+              <h1 class="cover-polam">Polam</h1>
+              <span class="cover-cinema">CINEMA</span>
+            </div>
+            <p class="cover-tagline">Book with confidence before you pay.</p>
+            <p class="lead">
+              A <strong>third-party cinema ticket booking platform</strong> built like Agoda for movie tickets, showing exact ads and trailers duration, live hall occupancy, and an interactive 3D view from any seat.
+            </p>
+          </div>
+
+          <div class="cover-ledger" aria-label="Course Information">
+            <div class="ledger-row">
+              <span class="ledger-key">Course</span>
+              <span class="ledger-val">ENT600 Technology Entrepreneurship</span>
+            </div>
+            <div class="ledger-row">
+              <span class="ledger-key">Lecturer</span>
+              <span class="ledger-val">Ms. Nur Amirah Abd Maskadiron</span>
+            </div>
+            <div class="ledger-row">
+              <span class="ledger-key">Pitching Date</span>
+              <span class="ledger-val">9 December 2026 (5 min)</span>
+            </div>
+            <div class="ledger-row">
+              <span class="ledger-key">NPD Classification</span>
+              <span class="ledger-val">Incremental NPD</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-directory" aria-label="Group Members">
+          <article class="team-member">
+            <img class="member-photo" src="assets/team/amir-hakim.jpg" width="88" height="88" fetchpriority="high" alt="Muhammad Amir Hakim Bin Noorzah" />
+            <div class="member-info">
+              <div class="member-name">Muhammad Amir Hakim Bin Noorzah</div>
+              <div class="member-meta">
+                <span class="member-id">2025159215</span>
+                <span class="member-class">CDCS2666A</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-member">
+            <img class="member-photo" src="assets/team/amir-azib.jpg" width="88" height="88" fetchpriority="high" alt="Muhammad Amir Azib Bin Masri" />
+            <div class="member-info">
+              <div class="member-name">Muhammad Amir Azib Bin Masri</div>
+              <div class="member-meta">
+                <span class="member-id">2025101653</span>
+                <span class="member-class">CDCS2666A</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-member">
+            <img class="member-photo" src="assets/team/daniel-farhan.jpg" width="88" height="88" fetchpriority="high" alt="Muhammad Daniel Farhan Bin Ahmad Yunus" />
+            <div class="member-info">
+              <div class="member-name">Muhammad Daniel Farhan Bin Ahmad Yunus</div>
+              <div class="member-meta">
+                <span class="member-id">2025119525</span>
+                <span class="member-class">CDCS2666A</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-member">
+            <img class="member-photo" src="assets/team/eqhlas-fiddeen.jpg" width="88" height="88" fetchpriority="high" alt="Eqhlas Fiddeen Bin Eddie Fuad" />
+            <div class="member-info">
+              <div class="member-name">Eqhlas Fiddeen Bin Eddie Fuad</div>
+              <div class="member-meta">
+                <span class="member-id">2025137227</span>
+                <span class="member-class">CDCS2666A</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-member">
+            <img class="member-photo" src="assets/team/afif-akmal.jpg" width="88" height="88" fetchpriority="high" alt="Muhammad Afif Akmal Bin Nasruddin" />
+            <div class="member-info">
+              <div class="member-name">Muhammad Afif Akmal Bin Nasruddin</div>
+              <div class="member-meta">
+                <span class="member-id">2025395601</span>
+                <span class="member-class">CDCS2596C</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: PROBLEM STATEMENT -->
+    <section class="slide" data-slide="2" aria-label="Slide 2: Problem Statement">
+      <div class="slide-inner">
+        <div class="problem-split">
+          <div class="problem-intro">
+            <div class="section-kicker">02 / PROBLEM STATEMENT</div>
+            <h2 class="headline">Booking a movie seat should not feel like gambling.</h2>
+            <p class="lead">
+              Existing cinema apps display a flat grid of taken or available squares. Moviegoers have to pay before they know how crowded the hall is, when the film actually starts, or what the screen looks like from their seat.
+            </p>
+
+            <div class="stat-ledger" aria-label="Survey Problem Validation (n = 113)">
+              <div class="stat-cell">
+                <div class="stat-num">72.6%</div>
+                <div class="stat-label">Regretted seat choice after paying</div>
+              </div>
+              <div class="stat-cell">
+                <div class="stat-num">47.8%</div>
+                <div class="stat-label">Cite bad angle or no view preview</div>
+              </div>
+              <div class="stat-cell">
+                <div class="stat-num">26.5%</div>
+                <div class="stat-label">Unsure if hall is crowded or quiet</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="problem-list">
+            <article class="problem-item">
+              <div class="problem-num">01</div>
+              <div>
+                <h3 class="problem-title">No visibility on hall crowd levels</h3>
+                <p class="problem-desc">
+                  26.5% of respondents cite not knowing whether a hall is crowded or quiet as their biggest booking issue before payment.
+                </p>
+              </div>
+            </article>
+
+            <article class="problem-item">
+              <div class="problem-num">02</div>
+              <div>
+                <h3 class="problem-title">No preview of the view from the seat</h3>
+                <p class="problem-desc">
+                  47.8% worry about seats being too front or side (26.5%) or having no screen-view preview (21.2%) on flat 2D seat maps.
+                </p>
+              </div>
+            </article>
+
+            <article class="problem-item">
+              <div class="problem-num">03</div>
+              <div>
+                <h3 class="problem-title">Hidden pre-show time and post-payment regret</h3>
+                <p class="problem-desc">
+                  72.6% have regretted their seat after paying (31.0% often, 41.6% once or twice), while listed times hide 15 to 20 minutes of ads.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <p class="footnote">
+          Source: Anonymous pre-launch survey (n = 113 moviegoers, ages 18–26). Existing cinema apps show seat availability only without pre-payment context.
+        </p>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: SOLUTION -->
+    <section class="slide" data-slide="3" aria-label="Slide 3: Solution Overview">
+      <div class="slide-inner">
+        <div class="solution-top">
+          <div>
+            <div class="section-kicker">03 / THE SOLUTION</div>
+            <h2 class="headline" style="margin-top:8px;">The Agoda for cinema tickets. Not a new cinema.</h2>
+          </div>
+          <div class="positioning-note">
+            <strong>Incremental NPD:</strong> Polam Cinema is a third-party booking channel. Users compare sessions, inspect seats in 3D, and pay on Polam — then watch the film at a <strong>partner cinema</strong>.
+          </div>
+        </div>
+
+        <div class="plates-grid">
+          <figure class="plate">
+            <button
+              class="plate-frame plate-trigger"
+              type="button"
+              data-fig="FIG. 01 · START TIME &amp; CROWD"
+              data-title="Know when the film really starts"
+              data-desc="Displays exact ads and trailers minutes alongside Live Crowd Meter status (Quiet session or Filling up)."
+              data-src="assets/prototype/02-showtime.png"
+              aria-label="Enlarge Figure 1: Polam Cinema showtimes with live occupancy and ads duration"
+            >
+              <img src="assets/prototype/02-showtime.png" width="1440" height="900" decoding="sync" alt="Polam Cinema showtimes with live occupancy and ads duration" />
+              <span class="plate-zoom-hint" aria-hidden="true">Enlarge</span>
+            </button>
+            <figcaption>
+              <div class="plate-fig">FIG. 01 · START TIME &amp; CROWD</div>
+              <div class="plate-title">Know when the film really starts</div>
+              <p class="plate-desc">
+                Displays exact ads and trailers minutes alongside Live Crowd Meter status (Quiet session or Filling up).
+              </p>
+            </figcaption>
+          </figure>
+
+          <figure class="plate">
+            <button
+              class="plate-frame plate-trigger"
+              type="button"
+              data-fig="FIG. 02 · SMART SEAT MAP"
+              data-title="Compare categories and angles"
+              data-desc="Distinguishes standard rows from gold premium recliners and shows live screen distance and viewing width on tap."
+              data-src="assets/prototype/03-seat-map.png"
+              aria-label="Enlarge Figure 2: Polam Cinema smart seat map showing seat I11 metrics"
+            >
+              <img src="assets/prototype/03-seat-map.png" width="1440" height="900" decoding="sync" alt="Polam Cinema smart seat map showing seat I11 metrics" />
+              <span class="plate-zoom-hint" aria-hidden="true">Enlarge</span>
+            </button>
+            <figcaption>
+              <div class="plate-fig">FIG. 02 · SMART SEAT MAP</div>
+              <div class="plate-title">Compare categories and angles</div>
+              <p class="plate-desc">
+                Distinguishes standard rows from gold premium recliners and shows live screen distance and viewing width on tap.
+              </p>
+            </figcaption>
+          </figure>
+
+          <figure class="plate">
+            <button
+              class="plate-frame plate-trigger"
+              type="button"
+              data-fig="FIG. 03 · 3D SEAT VIEW"
+              data-title="Preview your seat in 3D"
+              data-desc="Renders the real screen perspective from your chosen seat with distance, look-up angle, viewing cone, and audience toggle."
+              data-src="assets/prototype/04-3d-view.png"
+              aria-label="Enlarge Figure 3: Polam Cinema interactive 3D auditorium seat view"
+            >
+              <img src="assets/prototype/04-3d-view.png" width="1440" height="900" decoding="sync" alt="Polam Cinema interactive 3D auditorium seat view" />
+              <span class="plate-zoom-hint" aria-hidden="true">Enlarge</span>
+            </button>
+            <figcaption>
+              <div class="plate-fig">FIG. 03 · 3D SEAT VIEW</div>
+              <div class="plate-title">Preview your seat in 3D</div>
+              <p class="plate-desc">
+                Renders the real screen perspective from your chosen seat with distance, look-up angle, viewing cone, and audience toggle.
+              </p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: PROTOTYPE SHOWCASE (VIDEO) -->
+    <section class="slide" data-slide="4" aria-label="Slide 4: Product Demo Video">
+      <div class="slide-inner">
+        <div class="demo-top">
+          <div>
+            <div class="section-kicker">04 / PROTOTYPE SHOWCASE</div>
+            <h2 class="headline" style="margin-top:6px;">See your seat before you pay.</h2>
+          </div>
+          <a class="primary-link" href="https://wondrous-torte-9b49ea.netlify.app/#/" target="_blank" rel="noopener noreferrer">
+            Open Live Prototype
+          </a>
+        </div>
+
+        <div class="video-stage">
+          <img class="print-video-poster" src="assets/prototype/04-3d-view.png" alt="Polam Cinema 3D Seat View Demo" aria-hidden="true" />
+          <video id="demoVideo" controls playsinline preload="metadata" poster="assets/prototype/04-3d-view.png">
+            <source src="assets/video/polam-slide4-demo.mp4" type="video/mp4" />
+            Your browser does not support HTML5 video playback.
+          </video>
+          <button id="playOverlay" class="play-overlay" type="button" aria-label="Play Polam Cinema Product Demo Video">
+            <span class="play-circle" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" style="margin-left:3px;">
+                <polygon points="5,3 19,12 5,21" />
+              </svg>
+            </span>
+            <span class="play-caption">Play Product Demo (0m 50s · Voiceover &amp; Subtitles)</span>
+          </button>
+        </div>
+
+        <p class="demo-note">
+          Data shown in the prototype and demo video is simulated for presentation. Production deployment connects to partner cinemas through an API after partnership agreements.
+        </p>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: VALUE PROPOSITION -->
+    <section class="slide" data-slide="5" aria-label="Slide 5: Value Proposition and Comparison">
+      <div class="slide-inner">
+        <div>
+          <div class="section-kicker">05 / VALUE PROPOSITION</div>
+          <h2 class="headline" style="margin-top:8px;">What Polam shows that existing platforms do not.</h2>
+        </div>
+
+        <div class="table-scroll">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Existing Platforms (Benchmark)</th>
+                <th class="polam-col">Polam Cinema</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="feat-col">Ads &amp; Trailers Time</td>
+                <td class="bench-col" data-label="Existing Platforms">Lists ticket start time without pre-show duration</td>
+                <td class="polam-col" data-label="Polam Cinema">Shows exact ads and trailers duration plus true film start and end time</td>
+              </tr>
+              <tr>
+                <td class="feat-col">Crowd Visibility</td>
+                <td class="bench-col" data-label="Existing Platforms">Shows individual seats as taken or available only</td>
+                <td class="polam-col" data-label="Polam Cinema">Live Crowd Meter with total booked count and session status</td>
+              </tr>
+              <tr>
+                <td class="feat-col">Smart Seat Map</td>
+                <td class="bench-col" data-label="Existing Platforms">Static 2D grid with no perspective metrics</td>
+                <td class="polam-col" data-label="Polam Cinema">Category map showing instant distance to screen and viewing width</td>
+              </tr>
+              <tr>
+                <td class="feat-col">Seat Perspective</td>
+                <td class="bench-col" data-label="Existing Platforms">No preview of the view from the chosen seat</td>
+                <td class="polam-col" data-label="Polam Cinema">Interactive 3D Seat View with look-up comfort angle and viewing cone</td>
+              </tr>
+              <tr>
+                <td class="feat-col">Pre-Payment Confidence</td>
+                <td class="bench-col" data-label="Existing Platforms">Low — moviegoers guess and hope the seat is comfortable</td>
+                <td class="polam-col" data-label="Polam Cinema">High — users verify crowd, start time, and 3D perspective before paying</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="validation-strip" aria-label="Feature Validation Survey Results (n = 113)">
+          <div class="val-cell">
+            <span class="val-num">99.1%</span>
+            <span class="val-desc">Agree Smart Seat Map eases selection</span>
+          </div>
+          <div class="val-cell">
+            <span class="val-num">91.2%</span>
+            <span class="val-desc">Agree 3D Seat View avoids bad seats</span>
+          </div>
+          <div class="val-cell">
+            <span class="val-num">88.5%</span>
+            <span class="val-desc">Agree Crowd Meter helps decide</span>
+          </div>
+          <div class="val-cell val-highlight">
+            <span class="val-num">94.7%</span>
+            <span class="val-desc">Want to use Polam Cinema</span>
+          </div>
+        </div>
+
+        <p class="footnote">
+          Survey validation (n = 113, ratings 4–5 of 5). Benchmarked against existing local cinema apps (such as GSC and TGV); Polam competes as a third-party booking channel.
+        </p>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: TARGET CUSTOMER & BUSINESS MODEL -->
+    <section class="slide" data-slide="6" aria-label="Slide 6: Target Customer and Revenue Model">
+      <div class="slide-inner">
+        <div>
+          <div class="section-kicker">06 / TARGET MARKET &amp; COMMERCIALIZATION</div>
+          <h2 class="headline" style="margin-top:8px;">Built for moviegoers. Built to grow partner cinemas.</h2>
+        </div>
+
+        <div class="market-columns">
+          <div class="market-col">
+            <h3 class="col-heading">Target Customers</h3>
+            <ul class="brief-list">
+              <li><strong>Students and Young Adults (Ages 18–26):</strong> 100% of survey respondents (n = 113; 47.8% aged 21–23), with 51.3% visiting 2+ times/month and 57.5% booking via apps.</li>
+              <li><strong>Group Moviegoers:</strong> 25.7% cite choosing seats for a group as their biggest booking problem, and 14.2% rely on a friend to book.</li>
+              <li><strong>Experience-Focused Viewers:</strong> Audiences wanting quiet off-peak halls (88.5% value Crowd Meter) or verified sightlines (91.2% value 3D Seat View).</li>
+            </ul>
+          </div>
+
+          <div class="market-col">
+            <h3 class="col-heading">Why Partner Cinemas Join Polam</h3>
+            <ul class="brief-list">
+              <li><strong>New Sales Channel:</strong> Reaches moviegoers comparing sessions across halls on a third-party booking platform.</li>
+              <li><strong>Fills Quiet Sessions:</strong> Highlighting quiet showtimes converts off-peak inventory into paid tickets.</li>
+              <li><strong>Zero Development Cost:</strong> Partners offer Live Crowd Meter and 3D Seat View without building the technology in-house.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="revenue-strip">
+          <div>
+            <strong>Business Model:</strong> Polam earns a small commission from the partner cinema for each ticket sold through the platform. Partner cinemas pay no monthly software fee.
+          </div>
+          <span class="revenue-label">PAY-PER-TICKET COMMISSION</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 7: CLOSING & Q&A -->
+    <section class="slide" data-slide="7" aria-label="Slide 7: Closing and Questions">
+      <div class="slide-inner">
+        <div class="closing-grid">
+          <div class="closing-main">
+            <div class="section-kicker">07 / CLOSING</div>
+            <h2 class="headline">Book with confidence.</h2>
+            <p class="closing-recap">See the crowd. See the view. Then pay.</p>
+            <p class="lead">
+              Validated by 113 moviegoers — <strong>94.7% expressed intent to use Polam Cinema</strong>, while partner cinemas gain a commission-only sales channel.
+            </p>
+            <div class="closing-actions">
+              <a class="primary-link" href="https://wondrous-torte-9b49ea.netlify.app/#/" target="_blank" rel="noopener noreferrer">
+                Launch Live Prototype
+              </a>
+            </div>
+          </div>
+
+          <div class="closing-summary">
+            <div class="closing-summary-title">Core Capabilities</div>
+            <ul class="closing-points">
+              <li>01 · Exact Ads &amp; Trailers Start Time</li>
+              <li>02 · Live Crowd Meter &amp; Quiet Sessions</li>
+              <li>03 · Interactive 3D Seat View</li>
+            </ul>
+            <div class="closing-qa">Thank you. Questions &amp; Answers.</div>
+          </div>
+        </div>
+
+        <div class="closing-roster" aria-label="Team Roster">
+          <div class="roster-item">
+            <img src="assets/team/amir-hakim.jpg" width="38" height="38" decoding="sync" alt="Amir Hakim" />
+            <div class="roster-text">
+              <span class="roster-name">Amir Hakim</span>
+              <span class="roster-id">2025159215</span>
+            </div>
+          </div>
+          <div class="roster-item">
+            <img src="assets/team/amir-azib.jpg" width="38" height="38" decoding="sync" alt="Amir Azib" />
+            <div class="roster-text">
+              <span class="roster-name">Amir Azib</span>
+              <span class="roster-id">2025101653</span>
+            </div>
+          </div>
+          <div class="roster-item">
+            <img src="assets/team/daniel-farhan.jpg" width="38" height="38" decoding="sync" alt="Daniel Farhan" />
+            <div class="roster-text">
+              <span class="roster-name">Daniel Farhan</span>
+              <span class="roster-id">2025119525</span>
+            </div>
+          </div>
+          <div class="roster-item">
+            <img src="assets/team/eqhlas-fiddeen.jpg" width="38" height="38" decoding="sync" alt="Eqhlas Fiddeen" />
+            <div class="roster-text">
+              <span class="roster-name">Eqhlas Fiddeen</span>
+              <span class="roster-id">2025137227</span>
+            </div>
+          </div>
+          <div class="roster-item">
+            <img src="assets/team/afif-akmal.jpg" width="38" height="38" decoding="sync" alt="Afif Akmal" />
+            <div class="roster-text">
+              <span class="roster-name">Afif Akmal</span>
+              <span class="roster-id">2025395601</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bottom-nav">
+    <button id="prevBtn" class="nav-btn" type="button" aria-label="Previous slide">Previous</button>
+    <div id="dots" class="dots" role="tablist" aria-label="Slide navigation"></div>
+    <button id="nextBtn" class="nav-btn" type="button" aria-label="Next slide">Next</button>
+  </footer>
+
+  <!-- Accessible Lightbox Modal for Slide 3 Interface Plates -->
+  <div id="plateLightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-panel">
+      <div class="lightbox-bar">
+        <div class="lightbox-heading">
+          <span id="lightboxFig" class="plate-fig"></span>
+          <h3 id="lightboxTitle" class="lightbox-title"></h3>
+        </div>
+        <div class="lightbox-actions">
+          <button id="lbPrev" class="ctrl-btn" type="button" aria-label="Previous figure">Prev</button>
+          <button id="lbNext" class="ctrl-btn" type="button" aria-label="Next figure">Next</button>
+          <button id="lbClose" class="ctrl-btn lb-close-btn" type="button" aria-label="Close enlarged image">Close</button>
+        </div>
+      </div>
+      <div class="lightbox-media">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <p id="lightboxDesc" class="lightbox-desc"></p>
+    </div>
+  </div>
+
+  <!-- Toggleable Speaker Script Drawer -->
+  <aside id="scriptDrawer" class="script-drawer" role="region" aria-label="Speaker Script Notes" hidden>
+    <div class="script-header">
+      <div class="script-title-wrap">
+        <span id="scriptMeta" class="script-meta">SPEAKER SCRIPT · SLIDE 01 / 07</span>
+        <h3 id="scriptHeading" class="script-heading">Introduction</h3>
+      </div>
+      <div class="script-header-actions">
+        <button id="scriptModeBtn" class="script-mini-btn" type="button">All Slides</button>
+        <button id="scriptCloseBtn" class="script-mini-btn script-close-btn" type="button" aria-label="Close speaker script">Close</button>
+      </div>
+    </div>
+    <div id="scriptBody" class="script-body"></div>
+  </aside>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

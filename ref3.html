@@ -1,0 +1,1879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSP650 Project Progress - Gold Investment Guide System</title>
+  <meta name="description" content="CSP650 Project Progress Presentation for Gold Investment Guide System for Public Gold Dealers by Muhammad Amir Hakim Bin Noorzah." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true">
+    <div id="progressFill" class="progress-fill"></div>
+  </div>
+
+  <aside id="deckSidebar" class="deck-sidebar" aria-label="Presentation controls">
+    <div class="sidebar-rail">
+      <button id="sidebarToggle" class="rail-btn rail-toggle" type="button" aria-expanded="false" aria-controls="sidebarPanel" title="Toggle sidebar (M)">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M2.5 4h11M2.5 8h11M2.5 12h11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <div id="railCounter" class="rail-counter" aria-hidden="true">01<span>/12</span></div>
+      <div class="rail-spacer"></div>
+      <div class="rail-nav">
+        <button id="railPrevBtn" class="rail-btn" type="button" aria-label="Previous slide" title="Previous slide">&#8592;</button>
+        <button id="railNextBtn" class="rail-btn" type="button" aria-label="Next slide" title="Next slide">&#8594;</button>
+      </div>
+    </div>
+
+    <div id="sidebarPanel" class="sidebar-panel">
+      <div class="sidebar-head">
+        <div class="sidebar-page-focus">
+          <div class="sidebar-page-kicker">Current Slide</div>
+          <div id="sectionPill" class="deck-section-pill">01 · Cover</div>
+        </div>
+        <button id="sidebarClose" class="rail-btn" type="button" aria-label="Collapse sidebar" title="Collapse sidebar (M)">&#10005;</button>
+      </div>
+
+      <a class="portal-back" href="../" title="Back to Presentation Portal">&#8592; Back to Portal</a>
+
+      <div class="sidebar-list-head">
+        <span id="sidebarListLabel" class="sidebar-section-lbl">Slides (12)</span>
+        <button id="appendixToggleBtn" class="appendix-eye-btn" type="button" aria-pressed="false" title="Toggle Q&amp;A Appendix slides visibility (A)">
+          <svg class="eye-icon eye-closed" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/>
+            <line x1="1" y1="1" x2="23" y2="23"/>
+          </svg>
+          <svg class="eye-icon eye-open" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+          <span>Q&amp;A (6)</span>
+        </button>
+      </div>
+      <nav id="slideNavList" class="slide-nav-list" aria-label="Slide index"></nav>
+
+      <div class="sidebar-foot">
+        <div class="sidebar-ctrl-grid">
+          <button id="notesBtn" class="ctrl-btn" type="button" aria-expanded="false" aria-controls="notesDrawer" title="Toggle speaker notes (S)">Notes [S]</button>
+          <button id="timerBtn" class="ctrl-btn" type="button" title="Click to start or pause 15-min timer; double-click to reset">15:00</button>
+          <button id="exportPdfBtn" class="ctrl-btn" type="button" title="Export clean 16:9 PDF">PDF</button>
+          <button id="fullscreenBtn" class="ctrl-btn" type="button" title="Toggle fullscreen (F)">Full [F]</button>
+        </div>
+
+        <div class="nav-group" role="group" aria-label="Slide navigation">
+          <button id="prevBtn" class="nav-arrow" type="button" aria-label="Previous slide">&#8592;</button>
+          <div id="slideCounter" class="slide-counter" aria-live="polite">01 <span>/ 12</span></div>
+          <button id="nextBtn" class="nav-arrow" type="button" aria-label="Next slide">&#8594;</button>
+        </div>
+
+        <div class="sidebar-hint">Keys: &#8592; &#8594; · S Notes · A Appendix · M Menu</div>
+      </div>
+    </div>
+  </aside>
+
+  <div id="sidebarBackdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+  <button id="mobileMenuBtn" class="mobile-menu-fab" type="button" aria-label="Open presentation menu" aria-expanded="false">
+    <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+      <path d="M2.5 4h11M2.5 8h11M2.5 12h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </svg>
+    <span id="mobileFabCounter">01 / 12</span>
+  </button>
+
+  <main id="viewport" class="viewport" role="region" aria-label="CSP650 Progress Presentation">
+    <div class="stage">
+
+      <!-- ===============================================================
+           SLIDE 01: SIMPLE COVER
+           =============================================================== -->
+      <section class="slide active" data-section="01 · Cover"
+        data-notes="Assalamualaikum and good day Dr. Maslina. My name is Muhammad Amir Hakim and my supervisor is Madam Fauziah binti Ahmad. Today I will share my progress on the Gold Investment Guide System for Public Gold Dealers. First, let me explain who uses this system.">
+        <div class="slide-inner">
+          <div class="cover-top-strip stagger" data-d="1">
+            <span class="cover-course-pill">CSP650 · Project Progress Presentation</span>
+            <span class="cover-date">December 2026 · 15 Minutes</span>
+          </div>
+
+          <div class="cover-shell">
+            <div class="cover-left">
+              <h1 class="cover-h1">
+                <span class="reveal-line"><span>Gold Investment</span></span>
+                <span class="reveal-line"><span>Guide System for</span></span>
+                <span class="reveal-line"><span class="gold-shimmer-word">Public Gold Dealers</span></span>
+              </h1>
+              <div class="cover-rule-draw" aria-hidden="true"></div>
+              <p class="cover-sub stagger" data-d="2">
+                A web-based decision support platform combining K-Nearest Neighbor (K-NN) Buy guidance with exact Spread and DCA Sell math to help dealers guide long-term physical gold investors.
+              </p>
+            </div>
+
+            <aside class="cover-vault stagger" data-d="3" aria-label="Presenter and evaluation details">
+              <div class="dossier-top">
+                <div class="portrait-frame" data-zoom-src="assets/amir-hakim.jpg" data-zoom-caption="Muhammad Amir Hakim Bin Noorzah (2025159215 · CDCS2666A)">
+                  <img class="presenter-photo" src="assets/amir-hakim.jpg" alt="Muhammad Amir Hakim Bin Noorzah" width="112" height="132" />
+                  <span class="portrait-zoom">Zoom</span>
+                </div>
+                <div>
+                  <div class="presenter-role">Presented By</div>
+                  <div class="presenter-name">Muhammad Amir Hakim Bin Noorzah</div>
+                  <div class="presenter-id-pill">2025159215 · CDCS2666A</div>
+                  <div class="presenter-prog">CSP650 Final Year Project · UiTM</div>
+                </div>
+              </div>
+
+              <div class="meta-grid-2">
+                <div class="meta-tile">
+                  <div class="meta-item-k">Project Supervisor</div>
+                  <div class="meta-item-v">Madam Fauziah binti Ahmad</div>
+                </div>
+                <div class="meta-tile accent-tile">
+                  <div class="meta-item-k">Presented To</div>
+                  <div class="meta-item-v gold-hi">Ts. Dr. Maslina Binti Abdul Aziz</div>
+                </div>
+              </div>
+
+              <div class="dossier-foot">
+                <span>Stakeholder: Cik Izzati Safiah (PG Relau)</span>
+              </div>
+            </aside>
+          </div>
+
+          <div class="slide-foot stagger" data-d="4">
+            <span>Public Gold Malaysia Ecosystem · Gold Accumulation Program (GAP) Account</span>
+            <span>Use &#8592; &#8594; keys · Click portrait or any diagram to zoom</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 02: BACKGROUND OF STUDY (STORYTELLING FLOW FROM CH 1)
+           =============================================================== -->
+      <section class="slide" data-section="02 · Background of Study"
+        data-notes="Public Gold has 18 branches in Malaysia where investors join under a Dealer to save physical gold from RM100. Because Public Gold charges a 6 to 9 percent price gap, investors must hold long term to profit. The problem is many panic sell or expect quick gains due to low financial knowledge, rushing for profit, investing alone and no proper dealer tool. So a web guide helps dealers advise them better. Next, our objectives and scope.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">02 · Background of Study</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>Stakeholder Context, Relationship Problems &amp; Root Causes</span></span>
+              </h2>
+            </div>
+            <span class="slide-tag">Background &amp; Problem Context</span>
+          </div>
+
+          <div class="slide-body bg-layout">
+            <div class="bg-hero-strip stagger" data-d="1">
+              <div class="bg-hero-left">
+                <h3 class="lead-statement">
+                  <span>Current Business Process:</span>
+                  <strong>Dealer &amp; Investor Relationship</strong>
+                </h3>
+              </div>
+              <div class="bg-hero-right">
+                <p class="lead-context">
+                  Operating 18 branches in Malaysia since 2008, <strong>Public Gold</strong> pairs each investor with a <strong>Dealer</strong> under the Shariah-compliant <strong>Gold Accumulation Program (GAP)</strong> starting from RM100. Because PG's <strong>6-9% spread</strong> supports physical branches, Gold ATMs, buy-back guarantee and Ar-Rahnu, a strong <strong>dealer-investor relationship</strong> is essential so downliners stay committed past break-even.
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-cols">
+              <div class="bg-col">
+                <div class="bg-col-head">
+                  <span>1. Why the Relationship Breaks (Problem Statement)</span>
+                </div>
+                <div class="stat-stack">
+                  <div class="stat-row stagger" data-d="2">
+                    <div class="stat-num-wrap">
+                      <span class="stat-tag">PG Spread</span>
+                      <div class="stat-num">6-9%</div>
+                    </div>
+                    <div class="stat-copy">
+                      <strong>Misunderstood High Cost:</strong> Compared to bank gold accounts (3-7%), investors assume PG's highest spread merely pays dealer commissions instead of value-added physical services.
+                      <span class="stat-src">Market Spread Comparison · Interview with Cik Izzati</span>
+                    </div>
+                  </div>
+
+                  <div class="stat-row stagger" data-d="3">
+                    <div class="stat-num-wrap">
+                      <span class="stat-tag">Expectation</span>
+                      <div class="stat-num">Instant</div>
+                    </div>
+                    <div class="stat-copy">
+                      <strong>Early Dropout &amp; Panic Selling:</strong> Downliners expect gold bought today to profit tomorrow and perceive generic WhatsApp price updates as low-value, quitting before break-even.
+                      <span class="stat-src">Preliminary Interview · Cik Izzati Safiah</span>
+                    </div>
+                  </div>
+
+                  <div class="stat-row stagger" data-d="4">
+                    <div class="stat-num-wrap">
+                      <span class="stat-tag">Scam Risk</span>
+                      <div class="stat-num">RM10k</div>
+                    </div>
+                    <div class="stat-copy">
+                      <strong>Vulnerability to Quick-Return Traps:</strong> Without trusted guidance, impatient savers turn to illegal schemes promising RM10,000 in 3 hours from RM500 capital.
+                      <span class="stat-src">Securities Commission Malaysia Investor Alert (2026)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bg-col">
+                <div class="bg-col-head">
+                  <span>2. Root Causes &amp; Possible Solution</span>
+                </div>
+                <div class="story-chain">
+                  <article class="story-step stagger" data-d="2">
+                    <div class="step-num">01</div>
+                    <div>
+                      <h3 class="step-title">Stagnant Financial Literacy (57.1 &#8594; 59.1)</h3>
+                      <p class="step-desc">
+                        Malaysia's literacy index barely moved from 2018 to 2024 (NS2.0, 2025). Only <strong>29%</strong> of youth are financially literate with a <strong>37.3%</strong> investment gap (Ismail et al., 2025) and <strong>53,000</strong> under-30s owe <strong>RM1.9B</strong> (Saidi, 2024), reflecting a gap across all age groups.
+                      </p>
+                    </div>
+                  </article>
+
+                  <article class="story-step stagger" data-d="3">
+                    <div class="step-num">02</div>
+                    <div>
+                      <h3 class="step-title">Present Bias, Self-Directed Shift &amp; No Dealer Tools</h3>
+                      <p class="step-desc">
+                        Investors favor immediate gains (<strong>Present Bias</strong>, Spotlight 2025) while <strong>~50%</strong> act as self-directed investors (Noushin, 2026). Meanwhile, dealers lack dedicated tools to track GAP invoices or prove DCA break-even.
+                      </p>
+                    </div>
+                  </article>
+
+                  <article class="story-step step-sol stagger" data-d="4">
+                    <div class="step-num">&#8594;</div>
+                    <div>
+                      <h3 class="step-title">Possible Solution: Structured Web Guidance</h3>
+                      <p class="step-desc">
+                        A web platform pairing <strong>K-NN Buy signals</strong> with exact <strong>Spread and DCA Sell simulations</strong> can restore investor trust. To turn this possibility into reality, <strong>RO1 to RO3</strong> and clear scopes are defined next.
+                      </p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>Storyline: PG Ecosystem &#8594; Dealer-Investor Gap &#8594; Literacy &amp; Behavioral Causes &#8594; Possible Web Solution</span>
+            <span>Background &amp; Problem Context</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 03: OBJECTIVES & SCOPE
+           =============================================================== -->
+      <section class="slide" data-section="03 · Objectives & Scope"
+        data-notes="Here are our three objectives on the left: find user needs, design the system with K-NN AI and spread math then build the prototype. On the right is our scope so the project stays focused: Dealers, Guests and Live Admin users, GAP gold accounts only, web advice only and three gold price sources. Next, let us see why I picked this AI model and method.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">03 · Project Objectives &amp; Scope</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>Objectives &amp; Scope of Study</span></span>
+              </h2>
+            </div>
+            <span class="slide-tag">Verbatim Research Objectives (RO1-RO3)</span>
+          </div>
+
+          <div class="slide-body">
+            <div class="obj-scope-grid">
+              <div class="obj-panel stagger" data-d="1">
+                <div>
+                  <div class="panel-eyebrow">Project Objectives</div>
+                  <div class="obj-list">
+                    <div class="obj-item">
+                      <span class="obj-code">RO1</span>
+                      <p class="obj-text">To identify the requirements for Gold Investment Guide System.</p>
+                    </div>
+                    <div class="obj-item">
+                      <span class="obj-code">RO2</span>
+                      <p class="obj-text">To design a Gold Investment Guide System using K-Nearest Neighbor (KNN) prediction model and spread calculation formula.</p>
+                    </div>
+                    <div class="obj-item">
+                      <span class="obj-code">RO3</span>
+                      <p class="obj-text">To develop a prototype of the Gold Investment Guide System using K-Nearest Neighbor (KNN) prediction model and spread calculation formula.</p>
+                    </div>
+                  </div>
+                </div>
+                <p class="aim-note">
+                  <strong>Core Aim:</strong> Turn the possible solution into an actionable tool so Public Gold dealers coach downliners clearly on buy timing, break-even and net profit.
+                </p>
+              </div>
+
+              <div class="scope-panel stagger" data-d="2">
+                <div class="scope-eyebrow">Project Scope</div>
+                <div class="scope-grid">
+                  <article class="scope-card">
+                    <div>
+                      <div class="scope-k">01 · Target Users Scope</div>
+                      <h3 class="scope-h">Dealers &amp; All Downliners</h3>
+                      <p class="scope-p">Supports Public Gold dealers in guiding downliners across all ages, experience levels and capital sizes.</p>
+                    </div>
+                    <div class="scope-rule">Roles: Dealer · Guest · Live Admin (/admin)</div>
+                  </article>
+
+                  <article class="scope-card">
+                    <div>
+                      <div class="scope-k">02 · Product Scope</div>
+                      <h3 class="scope-h">GAP Account Focus Only</h3>
+                      <p class="scope-p">Strictly focused on the <strong>Gold Accumulation Program (GAP) Account</strong> under Public Gold Malaysia.</p>
+                    </div>
+                    <div class="scope-rule">Excludes: Gold Dinar, Gold Bar, bank gold, crypto or forex</div>
+                  </article>
+
+                  <article class="scope-card">
+                    <div>
+                      <div class="scope-k">03 · System Boundary Scope</div>
+                      <h3 class="scope-h">Web Guidance Only</h3>
+                      <p class="scope-p">Web-only decision support with no checkout payments. <strong>Buy/Hold</strong> uses K-NN while <strong>Sell/Hold</strong> uses Spread and DCA formulas.</p>
+                    </div>
+                    <div class="scope-rule">Actual trade remains on official PG portal</div>
+                  </article>
+
+                  <article class="scope-card">
+                    <div>
+                      <div class="scope-k">04 · Data Source Scope</div>
+                      <h3 class="scope-h">3-Source Price Pipeline</h3>
+                      <p class="scope-p">Historical <strong>Kaggle</strong> and <strong>Yahoo Finance (GC=F)</strong> for K-NN training, bridged with automated <strong>Public Gold</strong> live scraping.</p>
+                    </div>
+                    <div class="scope-rule">1980-2026 archive + 3x daily live sync</div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>Buy Guidance = Predictive (K-NN K=5) · Sell Guidance = Exact Math (Spread + DCA)</span>
+            <span>Objectives &amp; Scope</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 04: LITERATURE REVIEW (1/2) - KNN & EVOLUTIONARY PROTOTYPING
+           =============================================================== -->
+      <section class="slide" data-section="04 · Literature Review (1/2)"
+        data-notes="I chose K-NN because Hadi et al. (2025) got 85.85 percent accuracy at K equals 3 and Rodriguez-Serrano et al. (2024) showed bigger data needs a bigger K so I used K equals 5. For the method, I chose Evolutionary Prototyping. Earlier I only wrote Prototyping, though Senarath (2021) lists four types: Rapid Throwaway, Evolutionary, Incremental and Extreme. Below, Throwaway discards the draft while Evolutionary grows it into the final site. Next, five studies behind our features.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">04 · Literature Review (1 of 2)</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>Justification of Algorithm (K-NN) &amp; Conceptual Prototyping Shift</span></span>
+              </h2>
+            </div>
+            <span class="slide-tag highlight">Algorithm &amp; Methodology Justification</span>
+          </div>
+
+          <div class="slide-body">
+            <div class="lr-backbone-grid">
+              <!-- Left: Direct K-NN Justification -->
+              <div class="lr-pillar knn-pillar stagger" data-d="1">
+                <div class="lr-head-row">
+                  <h3 class="lr-choice-title">Selected Algorithm: K-Nearest Neighbor (K-NN)</h3>
+                  <span class="pill pill-gold">Tuned to K = 5</span>
+                </div>
+
+                <div class="lr-point-list">
+                  <div class="lr-point">
+                    <span class="lr-cite">Hadi et al. (2025)</span>
+                    Outputs <strong>direct investment signals</strong> instead of raw price regression, achieving <strong>85.85% baseline accuracy (F1 = 0.858)</strong> at <code>K = 3</code> via 5-fold cross-validation using RSI, MACD and ROC.
+                  </div>
+
+                  <div class="lr-point">
+                    <span class="lr-cite">Rodriguez-Serrano et al. (2024)</span>
+                    K-NN offers direct comparison and explainability, yet as non-parametric density estimation it cannot tune a loss function. <strong>Increasing K</strong> is the primary way to improve estimation on larger datasets, justifying <strong>K = 5</strong>.
+                  </div>
+
+                  <div class="lr-point">
+                    <span class="lr-cite">Martins et al. (2020)</span>
+                    Proven effective on <strong>nonlinear and volatile financial data</strong> by capturing historical similarity patterns without heavy black-box training.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right: Prototyping Justification + Conceptual Comparison Table (Throwaway vs Evolutionary) -->
+              <div class="lr-pillar proto-pillar stagger" data-d="2">
+                <div class="lr-head-row">
+                  <h3 class="lr-choice-title">Selected Method: Evolutionary Prototyping</h3>
+                  <span class="pill pill-good">Refined from 4 Types</span>
+                </div>
+
+                <div class="lr-point-list">
+                  <div class="lr-point" style="flex: 0 0 auto;">
+                    <span class="lr-cite">Senarath (2021) · Hadi et al. (2025) · Samir (2025)</span>
+                    My proposal stated <strong>Prototyping</strong> broadly, yet Senarath (2021) classifies four types: <strong>Rapid Throwaway</strong>, <strong>Evolutionary</strong>, <strong>Incremental</strong> and <strong>Extreme Prototyping</strong>. Narrowing down the two primary lifecycle approaches below (Samir, 2025), this project adopts <strong>Evolutionary Prototyping</strong> so validated iterations evolve directly into the live product.
+                  </div>
+
+                  <div class="table-scroll lr-table-wrap">
+                    <table class="clean-table">
+                      <thead>
+                        <tr>
+                          <th style="width: 24%;">Concept Aspect</th>
+                          <th style="width: 36%;">Throwaway (Literature)</th>
+                          <th class="col-hi" style="width: 40%;">Evolutionary (Adopted)</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td><strong>Prototype Role</strong></td>
+                          <td>Built fast to clarify specs then discarded before rebuilding.</td>
+                          <td class="col-hi">Core production codebase evolves continuously into Final System.</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Post-Demo Flow</strong></td>
+                          <td>Requires a separate full rebuild after initial evaluation.</td>
+                          <td class="col-hi">Stakeholder approval gate routes directly to production launch.</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Feedback Handling</strong></td>
+                          <td>Major revisions trigger re-coding on a new foundation.</td>
+                          <td class="col-hi">Stakeholder changes refine live Vercel builds directly across iterations.</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Development Fit</strong></td>
+                          <td>Higher rework cost and discard risk under short timelines.</td>
+                          <td class="col-hi">Minimal rework on Next.js, Supabase and Vercel stack.</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>Direct Justification: K-NN (K=5) for transparent Buy signals · Evolutionary Prototyping for zero-rebuild iteration</span>
+            <span>Literature Justification</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 05: LITERATURE REVIEW (2/2) - GAP -> SOLUTION MAPPING
+           =============================================================== -->
+      <section class="slide" data-section="05 · Literature Review (2/2)"
+        data-notes="Here are five studies and gold apps I compared. Each row shows what was missing on the left and what I built on the right. Past AI papers only guided solo investors without dealer tools or Public Gold's 6 to 9 percent price gap. Meanwhile, gold apps only show prices without buy advice. So I combined all three in one web tool. Next, how I changed the prototyping diagram.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">05 · Literature Review (2 of 2)</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>Existing Studies &amp; Market Systems: Gap-to-Solution Mapping</span></span>
+              </h2>
+            </div>
+            <span class="slide-tag">5 Core References</span>
+          </div>
+
+          <div class="slide-body">
+            <div class="table-card fill-table stagger" data-d="1" style="flex: 1;">
+              <div class="table-scroll">
+                <table class="clean-table">
+                  <thead>
+                    <tr>
+                      <th style="width: 16%;">Study / System</th>
+                      <th style="width: 24%;">Main Features</th>
+                      <th style="width: 29%;">Identified Gap</th>
+                      <th class="col-hi" style="width: 31%;">Implemented in This System</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Hadi et al. (2025)</strong><br /><span class="pill pill-gold" style="margin-top:4px;">Academic</span></td>
+                      <td>Web K-NN Buy/Hold/Sell (85.85%), RSI, MACD, ROC &amp; Confidence Score</td>
+                      <td>Personal investors only; no dealer downliner hub and no Public Gold 6-9% physical spread logic.</td>
+                      <td class="col-hi">Multi-downliner PG Code portfolio hub + exact 8% Spread &amp; DCA Sell calculator (separate from K-NN).</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Narendran (2024)</strong><br /><span class="pill pill-gold" style="margin-top:4px;">Academic</span></td>
+                      <td>ARIMA, LSTM, XGBoost &amp; LightGBM gold forecasting (93.82%)</td>
+                      <td>Pure forecasting benchmark; no interactive advisory UI and no personal break-even calculator.</td>
+                      <td class="col-hi">Actionable Buy/Hold dashboard with confidence votes + interactive Sell break-even &amp; A4 PDF statement.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Pakhrudin et al. (2020)</strong><br /><span class="pill pill-gold" style="margin-top:4px;">Academic</span></td>
+                      <td>Trader Hub platform with Expectancy Theory quality evaluation</td>
+                      <td>Built for retail forex traders; no Shariah physical GAP gold and no dealer WhatsApp sharing tools.</td>
+                      <td class="col-hi">Strictly Shariah-compliant Public Gold physical assets + 1-click 1080x1080 (1:1) WhatsApp advisory poster.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>TradingView (2026)</strong><br /><span class="pill" style="margin-top:4px;">Market</span></td>
+                      <td>Global XAU/USD charts, 100+ technical indicators &amp; community scripts</td>
+                      <td>Too complex for novice gold savers; no MYR/g GAP pricing and no physical spread simulation.</td>
+                      <td class="col-hi">Clean Guest &amp; Dealer UI in MYR/gram with simplified 3-indicator K-NN guidance &amp; interactive trend chart.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>PublicGoldPrice.com</strong><br /><span class="pill" style="margin-top:4px;">Market</span></td>
+                      <td>Live scraped daily Public Gold GAP 24K prices in MYR/gram</td>
+                      <td>Price display only; no AI Buy guidance, no invoice parser and no DCA profit tracker.</td>
+                      <td class="col-hi">3x daily Vercel Cron PG scraper + K-NN K=5 Buy engine + automated GAP PDF invoice parser (7 attributes).</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>Every gap identified in existing studies and market systems maps directly to a working module</span>
+            <span>Literature Gap Analysis</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 06: RESEARCH METHODOLOGY (1/3) - DIAGRAM EVOLUTION
+           =============================================================== -->
+      <section class="slide" data-section="06 · Methodology Evolution"
+        data-notes="Based on the table in Slide 4, I updated our prototyping diagram. On the left, the old study had an unclear dashed line and an extra build box, which meant throwing away the draft and rebuilding. On the right is my updated model using Next.js, Supabase and Vercel. I changed the dashed line into clear arrows with an Approved check, so the approved draft becomes the final site. Next, Iteration 1.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">06 · Research Methodology (1 of 3)</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>Adapting Literature Throwaway Model into Evolutionary Prototyping</span></span>
+              </h2>
+            </div>
+            <span class="slide-tag highlight">Model Adaptation</span>
+          </div>
+
+          <div class="slide-body">
+            <div class="evo-grid">
+              <div class="diagram-panel stagger" data-d="1">
+                <div class="diag-header">
+                  <span class="diag-title">Before · Literature Model (Hadi et al., 2025)</span>
+                  <span class="pill pill-bad">Throwaway Model</span>
+                </div>
+                <div class="zoom-frame" data-zoom-src="assets/rajah-2-6-throwaway.png" data-zoom-caption="Original Literature Model (Hadi et al., 2025) - Throwaway Prototyping">
+                  <img src="assets/rajah-2-6-throwaway.png" alt="Original Throwaway Prototyping diagram from Hadi et al. 2025" />
+                  <span class="zoom-hint">Click to zoom</span>
+                </div>
+                <ul class="diag-bullets">
+                  <li>Ambiguous <strong>unlabeled dashed line</strong> for iteration loop.</li>
+                  <li>Extra post-prototype <strong>Implementation</strong> phase assumes discarding &amp; rebuilding from scratch.</li>
+                </ul>
+              </div>
+
+              <div class="evo-arrow stagger" data-d="2" aria-hidden="true">
+                <div class="evo-arrow-circle">&#8594;</div>
+              </div>
+
+              <div class="diagram-panel new-ver stagger" data-d="3">
+                <div class="diag-header">
+                  <span class="diag-title">After · Adapted Evolutionary Model</span>
+                  <span class="pill pill-good">Adapted Reusable Framework</span>
+                </div>
+                <div class="zoom-frame" data-zoom-src="assets/fig-3-1-evolutionary.png" data-zoom-caption="Adapted Evolutionary Prototyping Lifecycle (Adapted from Hadi et al., 2025; Senarath, 2021; Samir, 2025)">
+                  <img src="assets/fig-3-1-evolutionary.png" alt="Adapted Evolutionary Prototyping lifecycle diagram" />
+                  <span class="zoom-hint">Click to zoom</span>
+                </div>
+                <ul class="diag-bullets">
+                  <li>Explicit directional arrows &amp; formal <strong>Approved?</strong> stakeholder decision gate (Yes / No).</li>
+                  <li>Production stack (Next.js, Supabase &amp; Vercel) evolves directly into <strong>Final System</strong> with zero wasted rebuild.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>Operationalizes the Throwaway-to-Evolutionary shift while staying reusable for future projects</span>
+            <span>Methodology Adaptation</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 07: RESEARCH METHODOLOGY MATRIX (PART 1: PLANNING + ITER 1)
+           =============================================================== -->
+      <section class="slide" data-section="07 · Methodology (1/2)"
+        data-notes="Here is Part 1 of my work plan. In Planning, I interviewed my stakeholder Cik Izzati and reviewed past studies. In Iteration 1, I gathered the first needs, designed the database and built Prototype 1. It already had the K-NN Buy guide, 8 percent Spread Sell math and our three price sources. I put it on Vercel so Cik Izzati could test and give feedback. Next, Iteration 2.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">07 · Research Methodology (2 of 3)</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>Planning &amp; 1st Iteration: Core Buy &amp; Sell Prototype</span></span>
+              </h2>
+            </div>
+            <span class="slide-tag">Methodology Matrix · Part 1 of 2</span>
+          </div>
+
+          <div class="slide-body">
+            <div class="table-card fill-table stagger" data-d="1" style="flex: 1; padding: 14px;">
+              <div class="table-scroll">
+                <table class="report-table">
+                  <thead>
+                    <tr>
+                      <th style="width: 12%;">Phase</th>
+                      <th style="width: 34%;">Activities</th>
+                      <th style="width: 17%;">Tools / Technique</th>
+                      <th style="width: 28%;">Deliverables</th>
+                      <th style="width: 9%;">Objectives</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="phase-cell">1. Planning</td>
+                      <td>
+                        <ol>
+                          <li>Conduct preliminary interview &amp; market analysis.</li>
+                          <li>Identify project title, problem statement &amp; scope.</li>
+                          <li>Review related literature on gold price prediction &amp; K-NN.</li>
+                          <li>Prepare project schedule &amp; proposal plan.</li>
+                        </ol>
+                      </td>
+                      <td>
+                        <ol>
+                          <li>Google Docs</li>
+                          <li>Google Sheets</li>
+                          <li>Foxit PDF Reader</li>
+                          <li>IEEE Xplore / Scholar</li>
+                        </ol>
+                      </td>
+                      <td>
+                        <ol>
+                          <li>Preliminary interview record.</li>
+                          <li>Defined problem statement &amp; scope.</li>
+                          <li>Literature review matrix.</li>
+                          <li>Gantt Chart &amp; Project Proposal.</li>
+                        </ol>
+                      </td>
+                      <td>N/A</td>
+                    </tr>
+                    <tr class="iter-banner">
+                      <td colspan="5">1st Iteration - Core Buy &amp; Sell Prototype Development</td>
+                    </tr>
+                    <tr>
+                      <td class="phase-cell">1. Analysis</td>
+                      <td>
+                        <ol>
+                          <li>Prepare structured interview questions for requirements gathering.</li>
+                          <li>Collect historical gold price data &amp; perform data cleaning.</li>
+                          <li>Identify functional requirements for core buy &amp; sell modules.</li>
+                        </ol>
+                      </td>
+                      <td>
+                        <ol>
+                          <li>Google Docs</li>
+                          <li>Python</li>
+                          <li>Supabase Cloud</li>
+                          <li>Foxit PDF Reader</li>
+                        </ol>
+                      </td>
+                      <td>
+                        <ol>
+                          <li>Interview questionnaire &amp; transcript.</li>
+                          <li>Cleaned historical gold price dataset.</li>
+                          <li>SRS for core modules.</li>
+                        </ol>
+                      </td>
+                      <td>N/A</td>
+                    </tr>
+                    <tr>
+                      <td class="phase-cell">2. Design</td>
+                      <td>
+                        <ol>
+                          <li>Design system architecture &amp; database schema.</li>
+                          <li>Create initial UI concept mockup for layout verification.</li>
+                          <li>Design workflow for price prediction &amp; spread calculation.</li>
+                          <li>Prepare initial Software Design Document (SDD).</li>
+                        </ol>
+                      </td>
+                      <td>
+                        <ol>
+                          <li>Draw.io / Mermaid.js</li>
+                          <li>Supabase Visualizer</li>
+                          <li>HTML5, CSS3 &amp; JS</li>
+                          <li>Antigravity IDE</li>
+                        </ol>
+                      </td>
+                      <td>
+                        <ol>
+                          <li>Architecture &amp; database diagrams.</li>
+                          <li>Initial UI concept mockup.</li>
+                          <li>Workflow &amp; calculation diagrams.</li>
+                          <li>Draft SDD.</li>
+                        </ol>
+                      </td>
+                      <td>N/A</td>
+                    </tr>
+                    <tr>
+                      <td class="phase-cell">3. Implementation</td>
+                      <td>
+                        <ol>
+                          <li>Set up database &amp; web application project environment.</li>
+                          <li>Develop core buy K-NN module &amp; run model accuracy evaluation.</li>
+                          <li>Develop core sell module using spread &amp; DCA formulas.</li>
+                          <li><strong>Deploy initial core prototype to Vercel Hosting</strong> &amp; collect feedback.</li>
+                        </ol>
+                      </td>
+                      <td>
+                        <ol>
+                          <li>Antigravity IDE</li>
+                          <li>Next.js (TypeScript)</li>
+                          <li>Supabase Cloud</li>
+                          <li>Vercel Hosting</li>
+                        </ol>
+                      </td>
+                      <td>
+                        <ol>
+                          <li>Configured DB &amp; project repository.</li>
+                          <li>Buy module &amp; KNN metrics (CM, MAPE, MAE).</li>
+                          <li>Functional sell calculation module.</li>
+                          <li>Initial Prototype 1 on Vercel &amp; feedback.</li>
+                        </ol>
+                      </td>
+                      <td>N/A</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>Research Methodology (Part 1 of 2) · Next slide continues 2nd Iteration</span>
+            <span>Planning &amp; 1st Iteration</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 08: RESEARCH METHODOLOGY MATRIX (PART 2: 2ND ITERATION)
+           =============================================================== -->
+      <section class="slide" data-section="08 · Methodology (2/2)"
+        data-notes="In Iteration 2, Cik Izzati's feedback guided the final updates. We added the PDF receipt scanner, WhatsApp poster, A4 sell report, English and Malay toggle, account delete safety and the live Admin panel on Vercel. After testing, she approved the live system in Meet 2. Next, let me show how her feedback became the Use Case diagram.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">08 · Research Methodology (3 of 3)</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>2nd Iteration: Automation, Access Control &amp; Production</span></span>
+              </h2>
+            </div>
+            <span class="slide-tag emerald">Methodology Matrix · Part 2 of 2</span>
+          </div>
+
+          <div class="slide-body">
+            <div class="table-card fill-table stagger" data-d="1" style="flex: 1; padding: 14px;">
+              <div class="table-scroll">
+                <table class="report-table">
+                  <thead>
+                    <tr>
+                      <th style="width: 12%;">Phase</th>
+                      <th style="width: 31%;">Activities</th>
+                      <th style="width: 16%;">Tools / Technique</th>
+                      <th style="width: 23%;">Deliverables</th>
+                      <th style="width: 18%;">Objectives</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr class="iter-banner">
+                      <td colspan="5">2nd Iteration - Automation, Access Control &amp; Final Production Deployment</td>
+                    </tr>
+                    <tr>
+                      <td class="phase-cell">1. Analysis</td>
+                      <td>
+                        <ol>
+                          <li>Analyze 10 Prototype 1 feedback points &amp; finalize automation, bilingual &amp; /admin requirements.</li>
+                          <li>Collect sample Public Gold GAP invoices &amp; document formatting rules.</li>
+                          <li>Finalize FR7-FR15, NFR5 and UC1-UC10 in SRS.</li>
+                        </ol>
+                      </td>
+                      <td>
+                        <ol>
+                          <li>Google Docs</li>
+                          <li>Satzinger &amp; IREB Framework</li>
+                          <li>pdfjs-dist Parser</li>
+                          <li>Foxit PDF Reader</li>
+                        </ol>
+                      </td>
+                      <td>
+                        <ol>
+                          <li>Updated Feedback 1 record (10 points).</li>
+                          <li>Invoice data extraction specifications.</li>
+                          <li>Finalized SRS (UC1-UC10).</li>
+                        </ol>
+                      </td>
+                      <td class="obj-cell">
+                        <span class="pill pill-good" style="margin-bottom: 6px;">RO1</span><br />
+                        To identify the requirements for Gold Investment Guide system.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="phase-cell">2. Design</td>
+                      <td>
+                        <ol>
+                          <li>Design automated invoice parsing process flow.</li>
+                          <li>Design UI for Guest View, EN/BM toggle, 1:1 poster, A4 print, account deletion &amp; live /admin.</li>
+                          <li>Finalize complete Software Design Document (SDD).</li>
+                        </ol>
+                      </td>
+                      <td>
+                        <ol>
+                          <li>Tailwind CSS</li>
+                          <li>Next.js Server Actions</li>
+                          <li>Google Docs</li>
+                        </ol>
+                      </td>
+                      <td>
+                        <ol>
+                          <li>Invoice parsing process flow diagram.</li>
+                          <li>UI mockups for dashboards, poster, print &amp; /admin.</li>
+                          <li>Finalized SDD.</li>
+                        </ol>
+                      </td>
+                      <td class="obj-cell">
+                        <span class="pill pill-good" style="margin-bottom: 6px;">RO2</span><br />
+                        To design a Gold Investment Guide system using K-NN prediction model and spread calculation formula.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="phase-cell">3. Implementation</td>
+                      <td>
+                        <ol>
+                          <li>Implement parser, poster, A4 print, EN/BM bilingual toggle, account deletion &amp; /admin whitelist.</li>
+                          <li><strong>Deploy full production app to Vercel</strong> with session cookie isolation &amp; 3x daily price sync.</li>
+                          <li>Conduct final Meet #2 demonstration &amp; stakeholder validation.</li>
+                        </ol>
+                      </td>
+                      <td>
+                        <ol>
+                          <li>Antigravity IDE</li>
+                          <li>Next.js 16</li>
+                          <li>Supabase Cloud</li>
+                          <li>Vercel Hosting</li>
+                          <li>Foxit PDF Reader</li>
+                        </ol>
+                      </td>
+                      <td>
+                        <ol>
+                          <li>Completed automation, bilingual &amp; /admin modules.</li>
+                          <li>Live production app including /admin on Vercel.</li>
+                          <li>Meet #2 validation record &amp; documentation.</li>
+                        </ol>
+                      </td>
+                      <td class="obj-cell">
+                        <span class="pill pill-good" style="margin-bottom: 6px;">RO3</span><br />
+                        To develop a prototype of the Gold Investment Guide System using K-NN model and spread calculation formula.
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>Upgraded from initial Prototype 1 Vercel deploy to finalized live production with 3x daily Cron</span>
+            <span>2nd Iteration Methodology</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 09: CHAPTER 4 FINDINGS (1/2) - REQUIREMENTS & USE CASE
+           =============================================================== -->
+      <section class="slide" data-section="09 · Use Case Findings"
+        data-notes="To turn interviews and 10 feedback points into the Use Case diagram, I followed three simple steps. First, I used the User Goal method to list actions in plain words. Second, I ran a CRUD table check across our data to catch missing actions like Login, Approve Dealer or Delete Account. Third, I wrote system rules FR1 to FR15 and NFR1 to NFR5, then locked in 10 Use Cases. Next, our biggest AI finding.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">09 · Project Findings (1 of 2)</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>From Stakeholder Interviews to Finalized Use Case Diagram</span></span>
+              </h2>
+            </div>
+            <span class="slide-tag emerald">10 Final Use Cases (UC1-UC10)</span>
+          </div>
+
+          <div class="slide-body">
+            <div class="uc-split">
+              <div class="req-flow">
+                <div class="req-step stagger" data-d="1">
+                  <div class="req-step-h">
+                    <span>1. Interview &amp; Feedback Extraction</span>
+                    <span class="pill">Interviews &amp; 10 Feedback</span>
+                  </div>
+                  <p class="req-step-p">Collected core dealer problems from stakeholder interviews and 10 Prototype 1 improvement suggestions to guide the final updates.</p>
+                </div>
+
+                <div class="req-step stagger" data-d="2">
+                  <div class="req-step-h">
+                    <span>2. User Goal &#8594; CRUD &#8594; FR/NFR &#8594; Use Cases</span>
+                    <span class="pill pill-gold">Textbook Flow</span>
+                  </div>
+                  <p class="req-step-p">Extracted Verb-Noun user goals and audited CRUD entity gaps before specifying <strong>FR1-FR15 &amp; NFR1-NFR5</strong>, finalizing <strong>UC1-UC10</strong> in the diagram.</p>
+                </div>
+
+                <div class="uc-pills-box stagger" data-d="3">
+                  <div class="panel-eyebrow" style="margin-bottom: 4px;">Finalized Use Case Scope (3 Actors · Verb-First UML)</div>
+                  <div class="uc-mini-grid">
+                    <div><strong>UC1</strong> Register Dealer Account</div>
+                    <div><strong>UC2</strong> View Buy Recommendations</div>
+                    <div><strong>UC3</strong> Login Account (Dealer/Admin)</div>
+                    <div><strong>UC4</strong> Delete Dealer Account (Dealer/Admin)</div>
+                    <div><strong>UC5</strong> Manage Investor Portfolio</div>
+                    <div><strong>UC6</strong> Upload and Parse Invoice</div>
+                    <div><strong>UC7</strong> Simulate Sell Spread &amp; Break-Even</div>
+                    <div><strong>UC8</strong> Generate Buy Poster &amp; Copywriting</div>
+                    <div><strong>UC9</strong> Generate Sell Analysis Statement</div>
+                    <div style="color: #FEF08A;"><strong>UC10</strong> Approve/Reject Dealer &amp; System Monitoring</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="diagram-panel new-ver stagger" data-d="2" style="padding: 16px;">
+                <div class="diag-header">
+                  <span class="diag-title">Final Use Case Diagram</span>
+                  <span class="pill">Verb-first · Zero crossing lines</span>
+                </div>
+                <div class="zoom-frame" data-zoom-src="assets/use-case-diagram-v2.png" data-zoom-caption="Final Use Case Diagram (UC1-UC10: Public Gold Dealer, Guest Investor & System Administrator)">
+                  <img src="assets/use-case-diagram-v2.png" alt="Final Use Case Diagram UC1 to UC10" />
+                  <span class="zoom-hint">Click to zoom full screen</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>All 10 Use Cases live on Vercel (fypemas-xi.vercel.app) · UC10 &amp; Admin UC3/UC4 on /admin (sb-pg-admin-auth)</span>
+            <span>Requirements &amp; Use Case Findings</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 10: PROJECT HIGHLIGHT - K-NN K=5 & ALTAIR VERIFICATION
+           =============================================================== -->
+      <section class="slide" data-section="10 · AI Validation Highlight"
+        data-notes="This is my biggest finding. My TypeScript K-NN reached 96.58 percent accuracy and 98.94 percent Buy precision, with only 14 wrong buy calls in 2,424 test days. First, I removed Sell from AI because selling depends on each investor's personal buy price, so spread math handles Sell with zero errors. Second, I used 12,149 days of data and K equals 5. Altair AI Studio from my class also scored 96.57 percent, proving my code works! Next, my build journey.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">10 · Project Findings (2 of 2) · Technical Highlight</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>K-NN (K=5) Evaluation &amp; Altair AI Studio Verification</span></span>
+              </h2>
+            </div>
+            <span class="slide-tag highlight">NEW FINDING · 96.58% Verified</span>
+          </div>
+
+          <div class="slide-body">
+            <div class="metric-bar stagger" data-d="1">
+              <div class="kpi kpi-main">
+                <div class="kpi-val" data-count="96.58" data-decimals="2" data-suffix="%">96.58%</div>
+                <div class="kpi-lbl">TypeScript K-NN (K=5)</div>
+              </div>
+              <div class="kpi kpi-em">
+                <div class="kpi-val" data-count="96.57" data-decimals="2" data-suffix="%">96.57%</div>
+                <div class="kpi-lbl">Altair Studio Cross-Check</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi-val" data-count="98.94" data-decimals="2" data-suffix="%">98.94%</div>
+                <div class="kpi-lbl">BUY Precision (14 FP)</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi-val" data-count="0.72" data-decimals="2" data-suffix="%">0.72%</div>
+                <div class="kpi-lbl">Avg. Price Error (MAPE)</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi-val" data-count="12149" data-comma="true">12,149</div>
+                <div class="kpi-lbl">Records (1980-2026)</div>
+              </div>
+            </div>
+
+            <div class="knn-split">
+              <div class="knn-insights">
+                <div class="insight-card stagger" data-d="2">
+                  <h3>Why Accuracy Jumped Above Literature (85.85% &#8594; 96.58%)</h3>
+                  <p>
+                    1. <strong>Separated Sell from K-NN:</strong> Sell depends on each investor's buy cost and 8% price gap rather than guessing. K-NN only chooses between <code>BUY</code> and <code>HOLD</code>.<br />
+                    2. <strong>Tuned K=3 &#8594; K=5:</strong> Across 12,116 cleaned daily records (9.5x larger than Hadi et al., 2025), checking <code>K=5</code> past days gives calmer signals during sudden price swings.
+                  </p>
+                </div>
+
+                <div class="insight-card stagger" data-d="3">
+                  <h3>Double-Checked in Altair AI Studio (80/20 Time Split)</h3>
+                  <p>
+                    Running the exact same past-to-future 80/20 test in <strong>Altair AI Studio 2026.1.1</strong> gave matching results across 2,423 test days: <code>1,307</code> correct Buy (TP), <code>14</code> wrong Buy (FP) and <code>69</code> missed Buy (FN), with just a 1-day Hold rounding gap (1,034 vs 1,033).
+                  </p>
+                </div>
+
+                <div class="insight-card stagger" data-d="4" style="background: var(--bg-elevated);">
+                  <h3>Recent 500-Day Test &amp; Daily Price Error</h3>
+                  <p>
+                    Testing day by day across the latest 500 days stays steady at <strong>94.68% accuracy</strong>, with predicted daily gold price differing by only <strong>&#177;RM 2.51/g</strong> on average (<strong>0.72% MAPE</strong>, rated <em>Highly Accurate</em> &lt;10% by Lewis, 1982).
+                  </p>
+                </div>
+              </div>
+
+              <div class="altair-stack stagger" data-d="3">
+                <div class="altair-box">
+                  <div class="altair-cap">
+                    <span>Altair AI Studio Pipeline</span>
+                    <span>10 Operators</span>
+                  </div>
+                  <div class="zoom-frame" data-zoom-src="assets/altair-process.png" data-zoom-caption="Altair AI Studio (RapidMiner) - 10-Operator K-NN Preprocessing & Evaluation Pipeline">
+                    <img src="assets/altair-process.png" alt="Altair AI Studio 10-operator K-NN process" />
+                    <span class="zoom-hint">Zoom pipeline</span>
+                  </div>
+                </div>
+
+                <div class="altair-box">
+                  <div class="altair-cap">
+                    <span>Altair Confusion Matrix</span>
+                    <span style="color: var(--emerald);">96.57% Acc</span>
+                  </div>
+                  <div class="zoom-frame" data-zoom-src="assets/altair-cm.png" data-zoom-caption="Altair AI Studio Confusion Matrix - Accuracy 96.57% (TP=1,307, FP=14, FN=69 & TN=1,033)">
+                    <img src="assets/altair-cm.png" alt="Altair AI Studio Confusion Matrix 96.57%" />
+                    <span class="zoom-hint">Zoom matrix</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>Reproducible &amp; Audited: scripts/evaluate_knn.ts matches Altair AI Studio on data/cleaned_gold_dataset.csv</span>
+            <span>Empirical Model Validation</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 11: CURRENT STATE (1/2) - JOURNEY, STAKEHOLDER & PROTOTYPES
+           =============================================================== -->
+      <section class="slide" data-section="11 · Current State (1/2)"
+        data-notes="Here is my current progress. Since I am not an AI student, I started early during the August break to learn the full process. I merged Kaggle, Yahoo Finance and Public Gold prices, then cleaned and tested everything in Python and TypeScript because I was weak in WEKA. This semester, my Business Analytics class taught Altair AI Studio, which confirmed my code is right. Both Meet 1 and Meet 2 with Cik Izzati passed all eight checks. Finally, my timeline.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">11 · Current State of the Project (1 of 2)</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>My Build Journey: From Semester Break ETL to Validated System</span></span>
+              </h2>
+            </div>
+            <a class="live-link-tag" href="https://fypemas-xi.vercel.app/" target="_blank" rel="noopener noreferrer">Live: fypemas-xi.vercel.app &#8599;</a>
+          </div>
+
+          <div class="slide-body">
+            <div class="journey-split">
+              <div class="journey-col">
+                <article class="story-node stagger" data-d="1">
+                  <div class="story-node-k">Aug '26 Semester Break · Early Start</div>
+                  <h3>Building the Full AI Pipeline as a Non-AI Track Student</h3>
+                  <p>Started early to master data preparation beyond just modeling: merged 3 sources (Kaggle, Yahoo Finance and 3x daily PG scraper), converted USD/oz &#8594; MYR/g and engineered RSI, MACD and ROC features.</p>
+                </article>
+
+                <article class="story-node stagger" data-d="2">
+                  <div class="story-node-k">Coursework Synergy · Data Mining &#8594; Business Analytics</div>
+                  <h3>Python/TypeScript Pipeline Verified in Altair AI Studio</h3>
+                  <p>Not fluent in WEKA from last semester's Data Mining class, so I coded cleaning and K-NN natively in Python and TypeScript. This semester's Business Analytics tools (scraping and Altair Studio) then confirmed my code's accuracy.</p>
+                </article>
+
+                <div class="meet-card stagger" data-d="3">
+                  <div class="meet-pair">
+                    <div class="meet-thumb-wrap portrait" data-zoom-src="assets/meet-izzati-1.jpeg" data-zoom-caption="Meet #1 (Face-to-Face): Iteration 1 Core Prototype Demo & Feedback with Cik Izzati Safiah">
+                      <img class="meet-photo" src="assets/meet-izzati-1.jpeg" alt="Meet 1 with Cik Izzati Safiah" />
+                      <span class="meet-thumb-cap">Meet #1 · Iter 1</span>
+                    </div>
+                    <div class="meet-thumb-wrap wide" data-zoom-src="assets/meet-izzati-2.jpeg" data-zoom-caption="Meet #2 (Google Meet): Live Iteration 2 Demo on fypemas-xi.vercel.app with Nurizzati Safiah">
+                      <img class="meet-photo" src="assets/meet-izzati-2.jpeg" alt="Meet 2 Google Meet with Nurizzati Safiah" />
+                      <span class="meet-thumb-cap">Meet #2 · Iter 2</span>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="meet-title">Stakeholder Validation Completed (Meet #1 &amp; Meet #2)</div>
+                    <p class="meet-desc">
+                      Validated both iterations with <strong>Cik Nurizzati Safiah</strong> (click either photo to zoom). Iteration 2 added PDF Parser, 1:1 Poster, A4 Print, Guest View, EN/BM bilingual toggle, account deletion and live <strong>/admin</strong> (8/8 aspects passed).
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="proto-showcase stagger" data-d="2">
+                <div class="proto-tabs" role="tablist" aria-label="Prototype evolution views">
+                  <button class="proto-tab active" type="button"
+                    data-src="assets/iter2-guest-light.png"
+                    data-caption="Iteration 2 (Latest): Guest View & Updated Light UI - Live K-NN Buy Guidance">Iter 2 · Live UI</button>
+                  <button class="proto-tab" type="button"
+                    data-src="assets/iter1-buy-ui.png"
+                    data-caption="Iteration 1 (Earlier): Initial Core Buy K-NN Prototype before UI revamp & automation">Iter 1 · Old Buy</button>
+                  <button class="proto-tab" type="button"
+                    data-src="assets/iter2-invoice-parser-live.png"
+                    data-caption="Live Invoice Parser & Portfolio Sell: Batch PDF Upload, 7-Attribute Auto Extraction & DCA Summary">Invoice Parser</button>
+                  <button class="proto-tab" type="button"
+                    data-src="assets/iter2-poster.png"
+                    data-caption="Iteration 2: 1080x1080 (1:1) Buy Recommendation Poster & WhatsApp Copywriting (EN/BM)">1:1 Poster</button>
+                  <button class="proto-tab" type="button"
+                    data-src="assets/iter2-admin-live.png"
+                    data-caption="Live Admin (/admin): Whitelist public.admin, Rejected (Final), session isolation & 3-layer delete">Live Admin (/admin)</button>
+                </div>
+
+                <div id="protoStage" class="proto-stage"
+                  data-zoom-src="assets/iter2-guest-light.png"
+                  data-zoom-caption="Iteration 2 (Latest): Guest View & Updated Light UI - Live K-NN Buy Guidance">
+                  <img id="protoImg" src="assets/iter2-guest-light.png" alt="Iteration 2 Live UI Screenshot" />
+                  <span class="zoom-hint">Click to zoom screenshot</span>
+                </div>
+
+                <div class="proto-meta-bar">
+                  <span id="protoDesc">Iteration 2 (Latest): Guest View &amp; Updated Light UI - Live K-NN Buy Guidance</span>
+                  <span class="tomorrow-badge" style="background: var(--emerald-soft); color: var(--emerald); border-color: var(--emerald-line);">Iter 2 Validated (Meet #2)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>Click any tab above to inspect real live modules · Click Meet #1 or Meet #2 photos to zoom</span>
+            <span>Current State · Engineering &amp; Validation Evidence</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 12: CURRENT STATE (2/2) - GANTT, DOCS STATUS & ROADMAP
+           =============================================================== -->
+      <section class="slide" data-section="12 · Current State (2/2)"
+        data-notes="To wrap up, all main system work for Milestone 2 is complete on Vercel including all 10 Use Cases, English and Malay toggle, account delete safety and Live Admin. Meet 2 validation is also done. Thesis Chapters 1 to 5 are updated, with Chapter 5 written early as advised. Right now I am only updating SRS and SDD before the January 2027 Exhibition. Thank you Dr. Maslina.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">12 · Current State of the Project (2 of 2)</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>Timeline Progress, Documentation Status &amp; Final Sprint</span></span>
+              </h2>
+            </div>
+            <span class="slide-tag highlight">On Track for Exhibition (Jan 2027)</span>
+          </div>
+
+          <div class="slide-body">
+            <div class="gantt-widget stagger" data-d="1">
+              <div class="gantt-head">
+                <span class="gantt-title">Project Schedule Tracker (Mar '26 &#8594; Dec '26)</span>
+                <button class="gantt-btn" type="button"
+                  data-zoom-src="assets/gantt-chart.png"
+                  data-zoom-caption="Full FYP Project Gantt Chart (Mar 2026 - Dec 2026)">View Full Gantt Chart &#8599;</button>
+              </div>
+
+              <div class="milestone-track">
+                <div class="ms-node done">
+                  <div class="ms-period"><span>Mar-Jul '26</span><span>&#10003;</span></div>
+                  <div class="ms-name">Planning &amp; Proposal</div>
+                  <div class="ms-sub">Interview, LR &amp; Ch 1-3 submitted (M1)</div>
+                </div>
+                <div class="ms-node done">
+                  <div class="ms-period"><span>Aug '26</span><span>&#10003;</span></div>
+                  <div class="ms-name">Semester Break</div>
+                  <div class="ms-sub">3-source ETL prep &amp; UI concept setup</div>
+                </div>
+                <div class="ms-node done">
+                  <div class="ms-period"><span>Sep-Oct '26</span><span>&#10003;</span></div>
+                  <div class="ms-name">1st Iteration</div>
+                  <div class="ms-sub">Core Buy/Sell, K-NN eval &amp; Meet #1</div>
+                </div>
+                <div class="ms-node current">
+                  <div class="ms-period"><span>Nov-Dec W3</span><span>NOW</span></div>
+                  <div class="ms-name">2nd Iteration &amp; Review</div>
+                  <div class="ms-sub">All UC1-UC10 live · Meet #2 validated</div>
+                </div>
+                <div class="ms-node">
+                  <div class="ms-period"><span>Jan 2027</span><span>NEXT</span></div>
+                  <div class="ms-name">Final &amp; Exhibition</div>
+                  <div class="ms-sub">Finalize SRS/SDD, Ch 1-5 &amp; showcase (M3)</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="status-split">
+              <div class="doc-tracker stagger" data-d="2">
+                <div class="card-label" style="margin-bottom: 2px;">
+                  <span>Deliverable Readiness Status</span>
+                  <span>Live Verified Snapshot</span>
+                </div>
+
+                <div class="doc-row">
+                  <div class="doc-name">Web System (UC1-10)</div>
+                  <div>
+                    <div class="doc-detail">Full production app live at <strong>fypemas-xi.vercel.app</strong> including <strong>/admin</strong> (EN/BM bilingual, cookie isolation &amp; 3-layer delete); Meet #2 validated.</div>
+                    <div class="doc-bar-wrap"><div class="doc-bar-fill" style="width: 100%;"></div></div>
+                  </div>
+                  <span class="pill pill-good" style="text-align: center;">100% Live</span>
+                </div>
+
+                <div class="doc-row">
+                  <div class="doc-name">Thesis Ch 1-5</div>
+                  <div>
+                    <div class="doc-detail">Chapters 2-5 updated to match Throwaway-to-Evolutionary adaptation, UC1-UC10 &amp; live /admin (Ch 5 drafted early per Dr. Maslina's advice).</div>
+                    <div class="doc-bar-wrap"><div class="doc-bar-fill" style="width: 90%;"></div></div>
+                  </div>
+                  <span class="pill pill-good" style="text-align: center;">Synced</span>
+                </div>
+
+                <div class="doc-row">
+                  <div class="doc-name">SRS Document</div>
+                  <div>
+                    <div class="doc-detail">Use Case descriptions drafted; updating to align with finalized FR1-FR15, NFR1-NFR5 and UC1-UC10 traceability.</div>
+                    <div class="doc-bar-wrap"><div class="doc-bar-fill gold" style="width: 60%;"></div></div>
+                  </div>
+                  <span class="pill pill-gold" style="text-align: center;">Refining</span>
+                </div>
+
+                <div class="doc-row">
+                  <div class="doc-name">SDD Document</div>
+                  <div>
+                    <div class="doc-detail">Core diagrams ready (Next.js System Architecture, Domain Class &amp; ERD); syncing admin whitelist &amp; full write-up next.</div>
+                    <div class="doc-bar-wrap"><div class="doc-bar-fill amber" style="width: 45%;"></div></div>
+                  </div>
+                  <button class="arch-btn" type="button"
+                    data-zoom-src="assets/system-architecture.png"
+                    data-zoom-caption="SDD Draft - System Architecture Diagram (Next.js 16, Supabase Cloud & Vercel Cron)">View Arch</button>
+                </div>
+              </div>
+
+              <div class="next-panel stagger" data-d="3">
+                <div>
+                  <div class="card-label" style="margin-bottom: 6px;">
+                    <span>Immediate Next Steps</span>
+                    <span>To Exhibition</span>
+                  </div>
+                  <ol class="next-list">
+                    <li><span class="next-num">1</span><span><strong>Meet #2 &amp; Live Upgrade Done:</strong> Google Meet #2 evidence captured with live EN/BM bilingual &amp; <code>/admin</code> verified in production.</span></li>
+                    <li><span class="next-num">2</span><span><strong>Final Docs:</strong> Align SRS (UC1-UC10) and SDD cleanly and complete final formatting and proofreading for Chapters 1-5.</span></li>
+                    <li><span class="next-num">3</span><span><strong>Exhibition (TBA):</strong> Will be announced later, expected late December 2026 or early January 2027 for Final Exhibition deck &amp; live demo.</span></li>
+                  </ol>
+                </div>
+
+                <div class="qa-box">
+                  <div>
+                    <div class="qa-title">Thank You, Dr. Maslina</div>
+                    <div class="qa-sub">Open for feedback, comments &amp; Q&amp;A</div>
+                  </div>
+                  <span class="pill pill-gold">Q&amp;A</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>Muhammad Amir Hakim Bin Noorzah (2025159215) · Supervisor: Madam Fauziah binti Ahmad</span>
+            <span>End of Progress Presentation · Q&amp;A Appendix via Menu Eye Toggle</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 13: APPENDIX 01 - METHODOLOGY ADAPTATION FLOW
+           =============================================================== -->
+      <section class="slide" data-appendix="true" data-section="A1 · Methodology Flow"
+        data-notes="If asked how I changed the methodology diagram, here are the four steps. First, Hadi et al. (2025) had a dashed return line and an extra build box. Second, Samir (2025) defines that as Throwaway Prototyping. Third, Senarath (2021) explains Evolutionary Prototyping keeps improving the same draft. Since I use Next.js, Supabase and Vercel, Step 4 removes the extra build box and adds an Approved check.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">Appendix 01 · Q&amp;A Methodology Deep Dive</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>How Literature Throwaway Model Evolved Into Evolutionary Diagram</span></span>
+              </h2>
+            </div>
+            <span class="slide-tag highlight">Supported by Senarath (2021) &amp; Samir (2025)</span>
+          </div>
+
+          <div class="slide-body qa-appendix-grid">
+            <div class="step4-strip stagger" data-d="1">
+              <article class="step-card">
+                <div class="step-k">Step 1 · Literature Baseline</div>
+                <h3 class="step-h">Hadi et al. (2025)</h3>
+                <p class="step-p">Baseline gold prediction flow ran <strong>Planning &#8594; Analysis/Design/Impl &#8594; Prototype &#8594; Implementation &#8594; System</strong> with an unlabeled dashed return loop.</p>
+              </article>
+
+              <article class="step-card">
+                <div class="step-k">Step 2 · Concept Diagnosis</div>
+                <h3 class="step-h">Samir (2025, p. 32)</h3>
+                <p class="step-p"><em>"Throwaway Prototyping builds a quick prototype to explore requirements, then discards it before developing the final system"</em> (explaining the baseline rebuild block).</p>
+              </article>
+
+              <article class="step-card">
+                <div class="step-k">Step 3 · Taxonomy Shift</div>
+                <h3 class="step-h">Senarath (2021, pp. 8-9)</h3>
+                <p class="step-p">Distinguishes <strong>Evolutionary Prototyping</strong> among 4 prototyping types: one live core codebase continuously matures across stakeholder cycles.</p>
+              </article>
+
+              <article class="step-card final-step">
+                <div class="step-k">Step 4 · Final Framework</div>
+                <h3 class="step-h">Adapted Reusable Flow</h3>
+                <p class="step-p">Removed extra rebuild block, replaced dashed loop with explicit <strong>Approved? (Yes/No)</strong> gate and kept phase names general for future reuse.</p>
+              </article>
+            </div>
+
+            <div class="app1-bottom stagger" data-d="2">
+              <div class="dual-diag-box">
+                <div class="mini-diag-col">
+                  <div class="mini-diag-cap">
+                    <span>Literature Baseline</span>
+                    <span class="pill pill-bad">Throwaway</span>
+                  </div>
+                  <div class="zoom-frame" data-zoom-src="assets/rajah-2-6-throwaway.png" data-zoom-caption="Literature Baseline (Hadi et al., 2025) showing unlabeled dashed loop & redundant post-prototype Implementation block">
+                    <img src="assets/rajah-2-6-throwaway.png" alt="Literature Throwaway Diagram" />
+                    <span class="zoom-hint">Zoom</span>
+                  </div>
+                </div>
+
+                <div class="evo-arrow" aria-hidden="true">
+                  <div class="evo-arrow-circle" style="width: 32px; height: 32px; font-size: 15px;">&#8594;</div>
+                </div>
+
+                <div class="mini-diag-col">
+                  <div class="mini-diag-cap">
+                    <span>Adapted Evolutionary Lifecycle</span>
+                    <span class="pill pill-good">Final</span>
+                  </div>
+                  <div class="zoom-frame" data-zoom-src="assets/fig-3-1-evolutionary.png" data-zoom-caption="Adapted Evolutionary Prototyping Model: explicit Approved? gate & direct progression to Final System">
+                    <img src="assets/fig-3-1-evolutionary.png" alt="Adapted Evolutionary Diagram" />
+                    <span class="zoom-hint">Zoom</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="diff-list-panel">
+                <div class="card-label" style="margin-bottom: 0;">
+                  <span>Three Structural Refinements</span>
+                  <span>Reusable Design</span>
+                </div>
+                <div class="diff-items">
+                  <div class="diff-item">
+                    <strong>1. Replaced Unclear Dashed Line With Explicit Decision Gate</strong>
+                    <span>Solid labeled arrows connect Prototype to an <strong>Approved?</strong> diamond: <em>No</em> returns to <strong>Analysis</strong> to capture new feedback, while <em>Yes</em> advances to completion.</span>
+                  </div>
+                  <div class="diff-item">
+                    <strong>2. Removed Redundant Post-Prototype Implementation Block</strong>
+                    <span>Because Next.js, Supabase and Vercel evolve one live repository continuously, no separate from-scratch rewrite occurs after final approval.</span>
+                  </div>
+                  <div class="diff-item">
+                    <strong>3. Preserved General Framework Reusability</strong>
+                    <span>Diagram intentionally displays generic phase labels rather than project-specific iteration counts so future teams can adopt the model cleanly.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>Q&amp;A Reference · Visual &amp; Theoretical Trail: Hadi et al. (2025) + Samir (2025) + Senarath (2021)</span>
+            <span>Appendix 1 of 6</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 14: APPENDIX 02 - USER GOAL, CRUD & REQUIREMENTS BACKUP
+           =============================================================== -->
+      <section class="slide" data-appendix="true" data-section="A2 · Textbook Backup"
+        data-notes="If asked for book proof on how I wrote requirements, here are the exact pages. First, Satzinger Chapter 3 starts with user goals in simple action-noun words. Second, Satzinger Chapter 5 uses a CRUD table to catch missing actions like Login, Delete Account and Approve Dealer. Third, IREB shows plain user needs come before system rules and then become our final 10 Use Cases. Click any image to zoom.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">Appendix 02 · Q&amp;A Academic Backup</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>Textbook Proof: User Goal, CRUD Matrix &amp; Requirements Flow</span></span>
+              </h2>
+            </div>
+            <span class="slide-tag emerald">Satzinger (7th ed.) &amp; IREB CPRE v3.0.1</span>
+          </div>
+
+          <div class="slide-body qa-appendix-grid">
+            <div class="flow5-ribbon stagger" data-d="1">
+              <div class="flow5-node">
+                <div class="flow5-k">01 · Elicitation</div>
+                <div class="flow5-t">User Needs</div>
+                <div class="flow5-s">Interviews &amp; Prototype 1 feedback captured in plain stakeholder words.</div>
+              </div>
+              <div class="flow5-node">
+                <div class="flow5-k">02 · Satzinger Ch. 3</div>
+                <div class="flow5-t">User Goal Technique</div>
+                <div class="flow5-s">Extracts Verb-Noun actor goals into preliminary Use Cases.</div>
+              </div>
+              <div class="flow5-node">
+                <div class="flow5-k">03 · Satzinger Ch. 5</div>
+                <div class="flow5-t">CRUD Matrix Audit</div>
+                <div class="flow5-s">Cross-checks entities to catch missing Register, Login &amp; Delete flows.</div>
+              </div>
+              <div class="flow5-node">
+                <div class="flow5-k">04 · IREB EU 3.1.2</div>
+                <div class="flow5-t">System Requirements</div>
+                <div class="flow5-s">Specifies testable FR1-FR15 &amp; NFR1-NFR5 before final lock.</div>
+              </div>
+              <div class="flow5-node hi">
+                <div class="flow5-k">05 · Final Output</div>
+                <div class="flow5-t">UC1-UC10 Diagram</div>
+                <div class="flow5-s">Final hierarchical Use Case scope &amp; Verb-Noun UML diagram.</div>
+              </div>
+            </div>
+
+            <div class="proof3-grid stagger" data-d="2">
+              <article class="proof-card">
+                <div class="diag-header">
+                  <span class="diag-title" style="font-size: 14px;">Satzinger (2016) · Ch. 3, p. 74</span>
+                  <span class="pill pill-gold">User Goal</span>
+                </div>
+                <blockquote class="proof-quote">
+                  "Encourage them to state each goal in the imperative <strong>verb-noun form</strong>, such as Add customer, Update order... Create a list of preliminary use cases organized by type of user."
+                </blockquote>
+                <p class="proof-apply"><strong>Applied here:</strong> Every Use Case starts directly with a verb (e.g. <em>Register Dealer Account</em>, <em>View Buy Recommendations</em>) without <code>UC:</code> prefix in UML.</p>
+                <div class="zoom-frame" data-zoom-src="assets/ref-satzinger-usergoal.png" data-zoom-caption="Satzinger, Jackson & Burd (7th ed., Ch. 3, p. 74): User Goal Technique & Verb-Noun Naming">
+                  <img src="assets/ref-satzinger-usergoal.png" alt="Satzinger User Goal Technique textbook page 74" />
+                  <span class="zoom-hint">Click to zoom book page</span>
+                </div>
+              </article>
+
+              <article class="proof-card">
+                <div class="diag-header">
+                  <span class="diag-title" style="font-size: 14px;">Satzinger (2016) · Ch. 5, p. 146</span>
+                  <span class="pill pill-gold">CRUD Cross-Check</span>
+                </div>
+                <blockquote class="proof-quote">
+                  "The <strong>CRUD technique</strong> is best used to take already identified use cases and verify that there are use cases for create, read, update, and delete as a cross-check."
+                </blockquote>
+                <p class="proof-apply"><strong>Applied here:</strong> Auditing domain entities exposed missing lifecycle actions (<em>Login Account</em>, <em>Delete Dealer Account</em> &amp; Admin approval).</p>
+                <div class="zoom-frame" data-zoom-src="assets/ref-satzinger-crud.png" data-zoom-caption="Satzinger, Jackson & Burd (7th ed., Ch. 5, pp. 146-147): CRUD Technique to Validate Use Cases">
+                  <img src="assets/ref-satzinger-crud.png" alt="Satzinger CRUD Technique textbook page 146" />
+                  <span class="zoom-hint">Click to zoom book page</span>
+                </div>
+              </article>
+
+              <article class="proof-card">
+                <div class="diag-header">
+                  <span class="diag-title" style="font-size: 14px;">IREB CPRE v3.0.1 · p. 19</span>
+                  <span class="pill pill-good">Abstraction Flow</span>
+                </div>
+                <blockquote class="proof-quote">
+                  "When business requirements and stakeholder requirements are expressed in durable work products... they <strong>precede the specification of system requirements</strong>."
+                </blockquote>
+                <p class="proof-apply"><strong>Applied here:</strong> User Requirements precede FR/NFR specifications, which then lock the finalized hierarchical Use Case list.</p>
+                <div class="zoom-frame" data-zoom-src="assets/ref-ireb-reqs.png" data-zoom-caption="IREB CPRE Foundation Level Syllabus v3.0.1 (EU 3.1.2, p. 19): Categories & Abstraction Levels">
+                  <img src="assets/ref-ireb-reqs.png" alt="IREB CPRE Syllabus page 19" />
+                  <span class="zoom-hint">Click to zoom syllabus</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>Click any textbook excerpt above to verify the exact primary source with supervisor or examiners</span>
+            <span>Appendix 2 of 6</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 15: APPENDIX 03 - FULL DATA PREPARATION, CLEANING & EVAL
+           =============================================================== -->
+      <section class="slide" data-appendix="true" data-section="A3 · Data & AI Pipeline"
+        data-notes="If asked how I prepared and tested the AI data, here are the four steps. First, I merged Kaggle 1980 to 2026 prices with Yahoo Finance and our Public Gold scraper. Second, I dropped 50 blank warm-up rows to keep 12,149 clean days and changed USD per ounce to Ringgit per gram. Third, I built RSI and MACD values and scaled training data only to avoid cheating. Fourth, all four tests scored between 94.68 and 96.58 percent.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">Appendix 03 · Q&amp;A End-to-End Data &amp; ML Pipeline</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>From 3 Raw Sources to Data Cleaning, Feature Engineering &amp; Evaluation</span></span>
+              </h2>
+            </div>
+            <span class="slide-tag highlight">12,199 Raw &#8594; 12,149 Cleaned &#8594; 12,116 Feature Rows</span>
+          </div>
+
+          <div class="slide-body qa-appendix-grid">
+            <div class="flow5-ribbon stagger" data-d="1">
+              <div class="flow5-node">
+                <div class="flow5-k">Step 1 · Raw Merge</div>
+                <div class="flow5-t">3 Data Sources</div>
+                <div class="flow5-s">Merged Kaggle archive + Yahoo <code>GC=F</code> gap-fill (12,199 sorted points) + 3x daily PG live scraper.</div>
+              </div>
+              <div class="flow5-node">
+                <div class="flow5-k">Step 2 · Cleaning</div>
+                <div class="flow5-t">Warm-Up &amp; Unit Fix</div>
+                <div class="flow5-s">Dropped first 50 NaN rows (&#8594; 12,149) and converted <code>USD/oz</code> to <code>MYR/g</code> (&#247; 31.1034768).</div>
+              </div>
+              <div class="flow5-node">
+                <div class="flow5-k">Step 3 · Features</div>
+                <div class="flow5-t">Technical Indicators</div>
+                <div class="flow5-s">Generated continuous <strong>RSI-14</strong>, <strong>MACD (12,26,9)</strong> &amp; Signal &#8594; 12,116 valid rows.</div>
+              </div>
+              <div class="flow5-node">
+                <div class="flow5-k">Step 4 · Train/Test</div>
+                <div class="flow5-t">Label &amp; Min-Max</div>
+                <div class="flow5-s">Rule labels (<code>RSI&#8804;52</code> discount) + past-to-future 80/20 split; Min-Max fit on Train only.</div>
+              </div>
+              <div class="flow5-node hi">
+                <div class="flow5-k">Step 5 · Verified</div>
+                <div class="flow5-t">4-Way Evaluation</div>
+                <div class="flow5-s">96.58% Split · 95.46% 5-Fold CV · 94.68% 500d Recent Test · 96.57% Altair.</div>
+              </div>
+            </div>
+
+            <div class="etl-bottom-grid stagger" data-d="2">
+              <div class="table-card fill-table" style="padding: 13px 15px;">
+                <div class="card-label" style="margin-bottom: 8px;">
+                  <span>Implemented Pipeline Scripts &amp; Transformations</span>
+                  <span>Reproducible Codebase</span>
+                </div>
+                <div class="table-scroll">
+                  <table class="clean-table">
+                    <thead>
+                      <tr>
+                        <th style="width: 24%;">Stage</th>
+                        <th style="width: 44%;">Exact Rule / Formula Applied</th>
+                        <th class="col-hi" style="width: 32%;">Output &amp; Destination</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><strong>Merge &amp; Trim</strong></td>
+                        <td><code>seed_merged_data.ts</code> merges <code>gold_dataset.csv</code> + <code>gap_data.csv</code>, sorts by date &amp; slices <code>ROWS_TO_DROP = 50</code>.</td>
+                        <td class="col-hi">12,149 continuous sorted daily records (1980-2026)</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Unit Conversion</strong></td>
+                        <td><code>(closeUsd * usdToMyrRate) / 31.1034768</code> rounded to 4 decimals (<code>MYR/gram</code>).</td>
+                        <td class="col-hi">Unified MYR/g scale matching Public Gold GAP</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Indicator Prep</strong></td>
+                        <td>Continuous <code>RSI-14</code> &amp; <code>MACD (12,26,9)</code> via <code>technicalindicators</code>; first 33 offset nulls excluded.</td>
+                        <td class="col-hi">12,116 complete rows seeded to <code>historical_prices</code></td>
+                      </tr>
+                      <tr>
+                        <td><strong>Live Sync &amp; Eval</strong></td>
+                        <td><code>app/api/scraper/sync</code> Cron (12:05 AM, 8 AM, 12 PM MYT) + <code>evaluate_knn.ts</code> benchmarked <code>K&#8712;[1..9]</code>.</td>
+                        <td class="col-hi"><code>K=5</code> selected: 96.58% Acc &amp; 0.72% MAPE</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="diff-list-panel">
+                <div class="card-label" style="margin-bottom: 0;">
+                  <span>Methodological Safeguards Built In</span>
+                  <span>Zero Data Leakage</span>
+                </div>
+                <div class="diff-items">
+                  <div class="diff-item">
+                    <strong>1. Past-to-Future 80/20 Split (No Future Cheating)</strong>
+                    <span>Trained on older history (9,692 days) and tested only on unseen recent years (2,424 days) instead of random mixing that leaks future prices.</span>
+                  </div>
+                  <div class="diff-item">
+                    <strong>2. Train-Only Scaling Range</strong>
+                    <span>Both <code>lib/ml/knn.ts</code> and <code>evaluate_knn.ts</code> lock min-max number ranges using training days only so test days stay unseen.</span>
+                  </div>
+                  <div class="diff-item">
+                    <strong>3. Recent 500-Day Day-by-Day Test</strong>
+                    <span>Matches how the live Vercel app behaves day by day over recent price moves (<strong>94.68% Acc</strong>, avg error <strong>&#177;RM 2.51/g</strong> and <strong>0.72% MAPE</strong>).</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>Q&amp;A Reference · Full pipeline verifiable via scripts/seed_merged_data.ts &amp; scripts/evaluate_knn.ts</span>
+            <span>Appendix 3 of 6</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 16: APPENDIX 04 - KNN BUY/HOLD SCOPE & 96.58% REALITY
+           =============================================================== -->
+      <section class="slide" data-appendix="true" data-section="A4 · K-NN Deep Dive"
+        data-notes="If asked why K-NN skips Sell and what 96.58 percent means, here is the simple answer. Two investors on the same day pay different prices: Investor A at RM450 profits and can sell, while Investor B at RM618 would lose and should hold, so spread math calculates Sell personally. Also, 96.58 percent still had 14 wrong buys and 69 missed buys, with 94.68 percent in live tests. So AI is a guide, not an auto-bot.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">Appendix 04 · Q&amp;A AI Model Defense</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>Why K-NN Predicts BUY/HOLD Only &amp; What 96.58% Really Means</span></span>
+              </h2>
+            </div>
+            <span class="slide-tag">Critical Reflection · Advisory Boundary</span>
+          </div>
+
+          <div class="slide-body">
+            <div class="knn-qa-split">
+              <!-- Left: Why remove SELL from KNN -->
+              <div class="qa-col-card stagger" data-d="1">
+                <div class="lr-head-row">
+                  <h3 class="lr-choice-title">1. Why Exclude SELL From K-NN?</h3>
+                  <span class="pill pill-good">Exact Math Formula</span>
+                </div>
+
+                <p class="step-p" style="font-size: 13px;">
+                  Unlike entry timing (shared market price dip), <strong>GAP Sell profitability depends on each investor's personal DCA cost &amp; 8% spread</strong>. No anonymous market classifier can know what a specific downliner paid per gram.
+                </p>
+
+                <div class="counter-example-grid">
+                  <div class="ce-box sell-ex">
+                    <span class="ce-tag">Same Day: RM 538/g (8% Spread)</span>
+                    <strong>Investor A (Avg DCA: RM 450/g)</strong><br />
+                    Break-Even: <strong>RM 489.13/g</strong><br />
+                    Net Profit &gt; 0 &#8594; Optimal Action: <strong>SELL</strong>
+                  </div>
+                  <div class="ce-box hold-ex">
+                    <span class="ce-tag">Same Day: RM 538/g (8% Spread)</span>
+                    <strong>Investor B (Avg DCA: RM 618/g)</strong><br />
+                    Break-Even: <strong>RM 671.74/g</strong><br />
+                    Below Cost &#8594; Optimal Action: <strong>HOLD</strong>
+                  </div>
+                </div>
+
+                <div class="formula-pill-box">
+                  <strong>Exact Math Engine (<code>lib/pg/spread.ts</code>):</strong><br />
+                  <code>Break-Even = Avg DCA / (1 - Spread)</code> · Signals <code>SELL</code> strictly when Net Profit &gt; RM 0, freeing K-NN (<code>K=5</code>) to focus only on <strong>BUY / HOLD</strong> discount zones.
+                </div>
+
+                <div class="diff-item" style="flex: 1;">
+                  <strong>Resulting Architecture Benefit (3-Class &#8594; 2-Class Clean Split)</strong>
+                  <span>Removing personal Sell decisions stops conflicting signals between investors with different buy prices. K-NN handles market Buy timing while exact accounting math gives exact RM profit &amp; break-even figures on Sell.</span>
+                </div>
+              </div>
+
+              <!-- Right: Does 96.58% mean error-free? -->
+              <div class="qa-col-card stagger" data-d="2">
+                <div class="lr-head-row">
+                  <h3 class="lr-choice-title">2. Does 96.58% Mean Error-Free?</h3>
+                  <span class="pill pill-bad">Honest Answer: No</span>
+                </div>
+
+                <div class="mini-err-bar">
+                  <div class="err-tile">
+                    <div class="err-v">14 Days</div>
+                    <div class="err-l">False Positives (1.06%)</div>
+                  </div>
+                  <div class="err-tile">
+                    <div class="err-v">69 Days</div>
+                    <div class="err-l">False Negatives (5.01%)</div>
+                  </div>
+                  <div class="err-tile">
+                    <div class="err-v" style="color: var(--emerald);">94.68%</div>
+                    <div class="err-l">Recent 500-Day Test</div>
+                  </div>
+                </div>
+
+                <div class="diff-items" style="flex: 1;">
+                  <div class="diff-item">
+                    <strong>What 96.58% Actually Measures (Pattern Alignment, Not Profit Guarantee)</strong>
+                    <span>It measures how faithfully K-NN reproduces the defined <strong>technical discount rule</strong> (SMA-14, RSI &amp; MACD) across 2,424 historical test days, not future certainty.</span>
+                  </div>
+                  <div class="diff-item">
+                    <strong>Where Errors Still Occur (FP &amp; FN Trade-Off)</strong>
+                    <span>Test split still produced <strong>14 False Positives</strong> (premature BUY alerts; 98.94% Precision) and <strong>69 False Negatives</strong> (missed discounts; 94.99% Recall).</span>
+                  </div>
+                  <div class="diff-item">
+                    <strong>Fast Price Jump Effect &amp; Dealer Control</strong>
+                    <span>During the sharp 2024-2026 rally, day-by-day 500-day accuracy softens slightly to <strong>94.68%</strong> (avg error &#177;RM 2.51/g). So the UI shows K-NN votes (e.g. 5/5) as a <strong>guide for dealers</strong>, not automatic trading.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>Balanced Technical Defense: Clear domain separation + transparent acknowledgment of ML limitations</span>
+            <span>Appendix 4 of 6</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 17: APPENDIX 05 - INVOICE PARSER MECHANISM & REAL SAMPLES
+           =============================================================== -->
+      <section class="slide" data-appendix="true" data-section="A5 · Invoice Parser Proof"
+        data-notes="If asked how the PDF scanner works, here are four steps plus real receipt samples. First, the browser reads page 1 of up to 10 PDFs with a server backup. Second, it detects green purchase or red buyback receipts. Third, Regex pulls seven exact details like reference number, date, weight and price without manual edits so records stay genuine. Fourth, duplicate numbers are blocked. Real redacted samples are shown on the right.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">Appendix 05 · Q&amp;A Receipt Automation Mechanism</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>PDF Invoice Parser Pipeline, Integrity Control &amp; Official Samples</span></span>
+              </h2>
+            </div>
+            <span class="slide-tag emerald">pdfjs-dist + Regex · Purchase &amp; Buyback Proofs</span>
+          </div>
+
+          <div class="slide-body">
+            <div class="parser-split">
+              <!-- Left: 4-Stage Parser Mechanism -->
+              <div class="qa-col-card stagger" data-d="1" style="padding: 13px 15px;">
+                <div class="lr-head-row">
+                  <h3 class="lr-choice-title">How the Parser Works (4 Stages)</h3>
+                  <span class="pill pill-gold">Max 10 PDFs/Batch</span>
+                </div>
+
+                <div class="parser-stages">
+                  <div class="parser-stage">
+                    <strong>1. Dual-Path Text Extraction (<code>pdfjs-dist</code>)</strong>
+                    <span>Extracts page 1 text directly inside the browser (<code>page.getTextContent()</code>) for speed and privacy, auto-falling back to <code>/api/invoices/parse</code> if text &lt; 20 chars.</span>
+                  </div>
+
+                  <div class="parser-stage">
+                    <strong>2. Document Type Classifier (Purchase vs Buyback)</strong>
+                    <span>Detects <code>/Buy\s*Back\s*Receipt|PV\s*\d+/i</code> to route into <strong>Red PV Buyback Parser</strong>; otherwise executes <strong>Green Proforma Purchase Parser</strong>.</span>
+                  </div>
+
+                  <div class="parser-stage">
+                    <strong>3. 7-Attribute Regex Extraction &amp; Date Normalization</strong>
+                    <span>Matches <code>Doc No / PV</code>, converts <code>DD/MM/YYYY &#8594; YYYY-MM-DD</code>, extracts product, <strong>Price/g</strong>, <strong>0.0001g</strong> precision weight &amp; <code>MYR Total</code>.</span>
+                  </div>
+
+                  <div class="parser-stage" style="border-color: var(--rust-line); background: rgba(185, 28, 28, 0.05);">
+                    <strong>4. Duplicate Reject &amp; Zero-Edit Audit Lock</strong>
+                    <span>Checks <code>existingSet + batchSeenSet</code> to block duplicates. Manual edits on extracted numbers are blocked; dealers may only <strong>Delete</strong> invalid preview rows before saving.</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right: Real Annotated Sample Invoices (Green & Red) -->
+              <div class="invoice-samples-col stagger" data-d="2">
+                <div class="inv-sample-card">
+                  <div class="diag-header">
+                    <span class="diag-title" style="font-size: 13px;">Sample 1 · Purchase Invoice (Inflow · Green)</span>
+                    <span class="pill pill-good">Doc #20429444 · 0.5009g</span>
+                  </div>
+                  <div class="zoom-frame" data-zoom-src="assets/inv-green-sample.png" data-zoom-caption="Official Public Gold Purchase Proforma Invoice (#20429444) - Highlighted Regex fields, PII redacted">
+                    <img src="assets/inv-green-sample.png" alt="Annotated Public Gold Purchase Proforma Invoice" />
+                    <span class="zoom-hint">Click to zoom invoice</span>
+                  </div>
+                </div>
+
+                <div class="inv-sample-card">
+                  <div class="diag-header">
+                    <span class="diag-title" style="font-size: 13px;">Sample 2 · Buyback Receipt (Outflow · Red PV)</span>
+                    <span class="pill pill-bad">PV 1016011 · -0.3000g</span>
+                  </div>
+                  <div class="zoom-frame" data-zoom-src="assets/inv-red-sample.png" data-zoom-caption="Official Public Gold Buyback Receipt (PV 1016011) - Highlighted Regex fields, IC/Tel/Bank PII redacted">
+                    <img src="assets/inv-red-sample.png" alt="Annotated Public Gold Buyback Receipt PV" />
+                    <span class="zoom-hint">Click to zoom receipt</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>Q&amp;A Reference · Orange boxes highlight exact Regex targets; personal IC, phone &amp; bank details redacted</span>
+            <span>Appendix 5 of 6</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           SLIDE 18: APPENDIX 06 - DOMAIN CLASS DIAGRAM & EXPLANATION
+           =============================================================== -->
+      <section class="slide" data-appendix="true" data-section="A6 · Domain Class"
+        data-notes="If asked about my Domain Class Diagram, it shows the eight main data boxes in my system. First, I used the Noun Technique from Satzinger to pick six stored items: Administrator, DealerRegistration, Dealer, Investor, GoldInvoice and GoldPriceRecord. Second, I used Brainstorming to add BuyGuidance and SellGuidance so AI Buy advice stays separate from personal Sell math. You can click the diagram to zoom in.">
+        <div class="slide-inner">
+          <div class="slide-head">
+            <div>
+              <div class="kicker">Appendix 06 · Q&amp;A Design &amp; Data Structure</div>
+              <h2 class="slide-title">
+                <span class="reveal-line"><span>Domain Class Diagram: How System Data Connects</span></span>
+              </h2>
+            </div>
+            <span class="slide-tag emerald">8 Classes · Noun &amp; Brainstorming</span>
+          </div>
+
+          <div class="slide-body">
+            <div class="uc-split">
+              <div class="req-flow">
+                <div class="req-step stagger" data-d="1">
+                  <div class="req-step-h">
+                    <span>1. How These 8 Classes Were Found</span>
+                    <span class="pill pill-gold">Satzinger Ch. 4</span>
+                  </div>
+                  <p class="req-step-p">
+                    <strong>Noun Technique (6 Core Items):</strong> Picked real nouns from user interviews (<code>Administrator</code>, <code>DealerRegistration</code>, <code>Dealer</code>, <code>Investor</code>, <code>GoldInvoice</code>, <code>GoldPriceRecord</code>).<br />
+                    <strong>Brainstorming (2 Helper Classes):</strong> Added <code>BuyGuidance</code> &amp; <code>SellGuidance</code> for live calculations without extra static tables.
+                  </p>
+                </div>
+
+                <div class="req-step stagger" data-d="2">
+                  <div class="req-step-h">
+                    <span>2. Three Main Flows in This Diagram</span>
+                    <span class="pill">Plain Explanation</span>
+                  </div>
+                  <p class="req-step-p">
+                    <strong>Access:</strong> <code>Administrator</code> checks <code>DealerRegistration</code> before approving a <code>Dealer</code>.<br />
+                    <strong>Portfolio:</strong> One <code>Dealer</code> manages many <code>Investor</code> profiles; each investor owns many <code>GoldInvoice</code> receipts.<br />
+                    <strong>Guidance Split:</strong> <code>BuyGuidance</code> checks <code>GoldPriceRecord</code>; <code>SellGuidance</code> combines <code>GoldInvoice</code> + <code>GoldPriceRecord</code>.
+                  </p>
+                </div>
+
+                <div class="uc-pills-box stagger" data-d="3">
+                  <div class="panel-eyebrow" style="margin-bottom: 4px;">Domain Class to Supabase Mapping</div>
+                  <div class="uc-mini-grid">
+                    <div><strong>Administrator</strong> &#8594; <code>public.admin</code></div>
+                    <div><strong>DealerRegistration</strong> &#8594; <code>dealer_registrations</code></div>
+                    <div><strong>Dealer</strong> &#8594; <code>auth.users</code> (OAuth)</div>
+                    <div><strong>Investor</strong> &#8594; <code>public.investors</code></div>
+                    <div><strong>GoldInvoice</strong> &#8594; <code>public.invoices</code></div>
+                    <div><strong>GoldPriceRecord</strong> &#8594; <code>daily</code> &amp; <code>historical</code></div>
+                    <div><strong>BuyGuidance</strong> &#8594; Live K-NN Engine</div>
+                    <div><strong>SellGuidance</strong> &#8594; Live Spread + DCA</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="diagram-panel new-ver stagger" data-d="2" style="padding: 16px;">
+                <div class="diag-header">
+                  <span class="diag-title">Domain Class Diagram</span>
+                  <span class="pill">8 Classes · 1-to-Many Links</span>
+                </div>
+                <div class="zoom-frame" data-zoom-src="assets/domain-class-diagram.png" data-zoom-caption="Domain Class Diagram (8 Classes: Access Control, Portfolio & Separated Buy/Sell Guidance)">
+                  <img src="assets/domain-class-diagram.png" alt="Domain Class Diagram with 8 Domain Classes" />
+                  <span class="zoom-hint">Click to zoom full screen</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-foot">
+            <span>Shows how system concepts connect before mapping into physical Supabase tables</span>
+            <span>Appendix 6 of 6</span>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <aside id="notesDrawer" class="notes-drawer" role="region" aria-label="Speaker Notes">
+    <div class="notes-head">
+      <span id="notesTitle">Speaker Notes</span>
+      <button id="notesClose" class="notes-close" type="button" aria-label="Close speaker notes">&times;</button>
+    </div>
+    <div id="notesBody" class="notes-body"></div>
+  </aside>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Zoomed visual preview">
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="Zoomed visual" />
+      <div class="lightbox-bar">
+        <span id="lightboxCaption"></span>
+        <button id="lightboxClose" class="lightbox-close" type="button">Close [Esc]</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="deck.js"></script>
+</body>
+</html>
