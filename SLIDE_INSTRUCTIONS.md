@@ -46,9 +46,15 @@ Antigravity AI akan letakkan ruang khas (*placeholder* kemas) jika gambar ini be
 
 Bina satu fail HTML **self-contained** (contohnya `index.html`, semua CSS & JS di dalam satu fail supaya terus jalan tanpa rosak apabila dibuka di mana-mana browser).
 
-### Tema & Visual:
-- **Tema Maybank MAE Modern:** Gabungan latar gelap premium (*Deep Obsidian / Slate* `#0B1120` & `#111827`) dengan aksen **Maybank Gold (`#FFC600`)**, **Amber (`#F59E0B`)**, dan **Emerald/Rose** untuk sentimen Positive/Negative *(boleh tambah butang Light/Dark toggle seperti `ref1.html`)*.
+### Tema, Konsep & Visual (Mesti Mengatasi `ref1.html`, `ref2.html`, `ref3.html`):
+- **Konsep Keseluruhan Lebih Premium:** Jangan sekadar tiru `ref1.html`, `ref2.html`, atau `ref3.html` — gabungkan kekuatan terbaik ketiga-tiganya (struktur kemas `ref3.html`, kekemasan tipografi `ref2.html`, dan tema Light/Dark + kontras moden `ref1.html`) dan tingkatkan lagi dari segi susun atur ruang (*visual hierarchy*), kedalaman kad (*glassmorphism + subtle border glow*), serta keharmonian warna.
+- **Tema Maybank MAE Modern:** Gabungan latar gelap premium (*Deep Obsidian / Slate* `#0B1120` & `#111827`) dengan aksen **Maybank Gold (`#FFC600`)**, **Amber (`#F59E0B`)**, dan **Emerald/Rose** untuk sentimen Positive/Negative *(wajib ada butang Light/Dark toggle seperti `ref1.html`)*.
 - **Tipografi:** `Space Grotesk` / `Sora` untuk tajuk + `Plus Jakarta Sans` untuk isi + `IBM Plex Mono` untuk nama operator & nombor.
+
+### Responsive Mobile View (Wajib Kemas di Telefon & Web):
+- **Susun Atur Fleksibel (`@media (max-width: 768px)`):** Semua grid 2–4 kolum (kad ahli kumpulan, kad operator, perbandingan sebelum/selepas) automatik bertukar ke susunan 1 kolum dengan *padding* dan saiz fon yang selesa dibaca di telefon — **tiada teks terpotong atau *horizontal overflow***.
+- **Slide Boleh Tatal di Skrin Kecil:** Pada mobile, kandungan slide yang panjang boleh *scroll* menegak dengan lancar di dalam viewport.
+- **Navigasi Mesra Sentuhan:** Butang Prev/Next bersaiz mudah tekan + sokongan **touch swipe kiri/kanan** (`touchstart` / `touchend`) untuk tukar slide di telefon, serta sidebar index yang kemas sebagai *drawer* pada skrin kecil.
 
 ### Transition, Motion & Animation (Naik Taraf Dari Reference):
 1. **Smooth Directional Slide Transitions:** Gunakan `cubic-bezier(0.22, 1, 0.36, 1)` dengan gabungan *fade + slight slide + subtle scale* apabila bertukar slide.
@@ -180,9 +186,10 @@ Tugas anda ialah membina satu fail slide pembentangan HTML5 yang lengkap dan sel
 
 Syarat wajib:
 1. Ikut semua struktur slide, fakta dataset, dan penerangan mudah (zero-jargon, mesra pemula, ada contoh sebenar) seperti dalam `SLIDE_INSTRUCTIONS.md`.
-2. Reka bentuk mesti JAUH LEBIH CANTIK daripada `ref1.html`, `ref2.html`, dan `ref3.html` dari segi visual (tema Maybank MAE Gold + Deep Obsidian dengan butang Light/Dark mode), transition slide yang licin, staggered entrance animations, dan interaktif pipeline untuk bahagian Text Processing.
-3. Pada Slide 1 (Cover), paparkan kesemua 4 kad ahli kumpulan lengkap dengan gambar potret mereka (`images/amir.jpeg`, `images/azib.jpeg`, `images/daniel.jpeg`, `images/eqhlas.jpeg`), nama penuh, dan no. pelajar daripada `images/README.txt`.
-4. Masukkan gambar sebenar `text process gambar.png` dan `process docs from data.png` pada slide Text Processing, dan sediakan kotak placeholder yang kemas untuk screenshot Data Scraping supaya saya hanya perlu isi/ganti gambar sahaja.
-5. Sediakan navigasi penuh (arrow keys, progress bar, sidebar index, fullscreen `F`, speaker notes `S`) dan butang `Export PDF` yang menggunakan `@media print` 16:9 bersih (tanpa animasi tersekat) supaya saya boleh terus eksport menjadi `Group X_CDCS2666A_PROGRESS.pdf`.
-6. Selepas siap, beritahu saya bahagian mana yang masih perlukan screenshot atau maklumat tambahan daripada saya.
+2. Reka bentuk, tema, dan konsep keseluruhan mesti JAUH LEBIH CANTIK daripada `ref1.html`, `ref2.html`, dan `ref3.html` dari segi visual (tema Maybank MAE Gold + Deep Obsidian dengan butang Light/Dark mode), visual hierarchy, transition slide yang licin, staggered entrance animations, dan interaktif pipeline untuk bahagian Text Processing.
+3. Wajib **100% responsive untuk Web View DAN Mobile View**: pada skrin telefon (`<= 768px`), grid automatik jadi 1 kolum tanpa horizontal overflow, slide boleh scroll dengan selesa, butang mesra sentuhan, dan menyokong *touch swipe* kiri/kanan untuk tukar slide.
+4. Pada Slide 1 (Cover), paparkan kesemua 4 kad ahli kumpulan lengkap dengan gambar potret mereka (`images/amir.jpeg`, `images/azib.jpeg`, `images/daniel.jpeg`, `images/eqhlas.jpeg`), nama penuh, dan no. pelajar daripada `images/README.txt`.
+5. Masukkan gambar sebenar `text process gambar.png` dan `process docs from data.png` pada slide Text Processing, dan sediakan kotak placeholder yang kemas untuk screenshot Data Scraping supaya saya hanya perlu isi/ganti gambar sahaja.
+6. Sediakan navigasi penuh (arrow keys, touch swipe, progress bar, sidebar index, fullscreen `F`, speaker notes `S`) dan butang `Export PDF` yang menggunakan `@media print` 16:9 bersih (tanpa animasi tersekat) supaya saya boleh terus eksport menjadi `Group X_CDCS2666A_PROGRESS.pdf`.
+7. Selepas siap, beritahu saya bahagian mana yang masih perlukan screenshot atau maklumat tambahan daripada saya.
 ```
