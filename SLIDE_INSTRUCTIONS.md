@@ -1,4 +1,4 @@
-# Panduan Lengkap Bina Slide Progress Update (Group 1 — CDCS2595E)
+# Panduan Lengkap Bina Slide Progress Update (CDCS2666A)
 
 > **Fail ini disediakan untuk ahli kumpulan & Antigravity AI.**
 > Selepas `git pull`, ikut arahan di bawah (atau terus guna **Master Prompt** di bahagian paling bawah fail ini dalam Antigravity).
@@ -9,8 +9,8 @@
 
 - **Tarikh Akhir:** **10:00 PM, Jumaat 18 Disember 2026**
 - **Format Hantaran:**
-  1. `Group 1_CDCS2595E_PROGRESS.pdf` (eksport daripada slide HTML ke PDF 16:9)
-  2. `Group 1_CDCS2595E_PROGRESS.rmp` (salin & tukar nama daripada `MAE_Review_Text_Processing.rmp`)
+  1. `Group X_CDCS2666A_PROGRESS.pdf` *(gantikan `X` dengan nombor kumpulan anda — eksport daripada slide HTML ke PDF 16:9)*
+  2. `Group X_CDCS2666A_PROGRESS.rmp` *(salin & tukar nama daripada `MAE_Review_Text_Processing.rmp`)*
 - **Tempat Hantar:** Folder kumpulan masing-masing di SharePoint **GROUP PROJECT**.
 
 ### 3 Bahagian Wajib Ada Dalam Slide:
@@ -38,7 +38,7 @@
 
 Antigravity AI akan letakkan ruang khas (*placeholder* kemas) jika gambar ini belum ada, jadi ahli kumpulan hanya perlu ambil screenshot dan gantikan:
 1. **Screenshot Proses Data Scraping** (contoh: paparan Google Play Store / extension atau skrip scraper / paparan Google Sheets `MAE_Google_Play_Review__22336289`).
-2. *(Pilihan)* **Nama Pensyarah** di Slide 1 (Cover) dan screenshot panel **Parameters** untuk operator tertentu (contoh: `Map` atau `Process Documents from Data`) jika mahu tunjuk tetapan secara terperinci.
+2. *(Pilihan)* **Nombor Kumpulan & Nama Pensyarah** di Slide 1 (Cover) dan screenshot panel **Parameters** untuk operator tertentu (contoh: `Map` atau `Process Documents from Data`) jika mahu tunjuk tetapan secara terperinci.
 
 ---
 
@@ -61,7 +61,7 @@ Bina satu fail HTML **self-contained** (contohnya `index.html`, semua CSS & JS d
    - Mod **Fullscreen (`F`)** dan **Speaker Notes (`S`)** (skrip ringkas untuk pembentang).
 6. **Clean 16:9 Export PDF (`@media print`):**
    - Wajib ada butang **`Export PDF`** di bar atas.
-   - Dalam `@media print`, matikan semua animasi (`animation: none !important; opacity: 1 !important; transform: none !important;`), paksa setiap `<section class="slide">` berada pada `page-break-after: always;` dengan saiz `@page { size: 16in 9in; margin: 0; }` supaya hasil PDF **`Group 1_CDCS2595E_PROGRESS.pdf`** keluar bersih, penuh 16:9, dan tidak terpotong.
+   - Dalam `@media print`, matikan semua animasi (`animation: none !important; opacity: 1 !important; transform: none !important;`), paksa setiap `<section class="slide">` berada pada `page-break-after: always;` dengan saiz `@page { size: 16in 9in; margin: 0; }` supaya hasil PDF **`Group X_CDCS2666A_PROGRESS.pdf`** keluar bersih, penuh 16:9, dan tidak terpotong.
 
 ---
 
@@ -72,7 +72,7 @@ Bina satu fail HTML **self-contained** (contohnya `index.html`, semua CSS & JS d
 ### Slide 1: Cover Page
 - Tajuk: **Sentiment Analysis of Maybank MAE App Reviews**
 - Subtajuk: *ISP610 Group Project Progress Update*
-- Info: **Group 1 · CDCS2595E** | Tarikh: Disember 2026
+- Info: **CDCS2666A** *(isi nombor kumpulan anda)* | Tarikh: Disember 2026
 - **Kad Ahli Kumpulan (dengan gambar potret 400x400 dari `images/`):**
   1. **MUHAMMAD AMIR HAKIM BIN NOORZAH** (`2025159215`) — `images/amir.jpeg`
   2. **MUHAMMAD AMIR AZIB BIN MASRI** (`2025101653`) — `images/azib.jpeg`
@@ -176,13 +176,13 @@ Terangkan dalam kad mudah + contoh:
 ```text
 Baca fail SLIDE_INSTRUCTIONS.md, images/README.txt, ref1.html, ref2.html, ref3.html, MAE_Review_Text_Processing.rmp, text process gambar.png, dan process docs from data.png dalam workspace ini.
 
-Tugas anda ialah membina satu fail slide pembentangan HTML5 yang lengkap dan self-contained bernama `index.html` untuk Progress Update projek kami (Group 1 - CDCS2595E: Sentiment Analysis of Maybank MAE App Reviews).
+Tugas anda ialah membina satu fail slide pembentangan HTML5 yang lengkap dan self-contained bernama `index.html` untuk Progress Update projek kami (Kelas CDCS2666A: Sentiment Analysis of Maybank MAE App Reviews).
 
 Syarat wajib:
 1. Ikut semua struktur slide, fakta dataset, dan penerangan mudah (zero-jargon, mesra pemula, ada contoh sebenar) seperti dalam `SLIDE_INSTRUCTIONS.md`.
 2. Reka bentuk mesti JAUH LEBIH CANTIK daripada `ref1.html`, `ref2.html`, dan `ref3.html` dari segi visual (tema Maybank MAE Gold + Deep Obsidian dengan butang Light/Dark mode), transition slide yang licin, staggered entrance animations, dan interaktif pipeline untuk bahagian Text Processing.
 3. Pada Slide 1 (Cover), paparkan kesemua 4 kad ahli kumpulan lengkap dengan gambar potret mereka (`images/amir.jpeg`, `images/azib.jpeg`, `images/daniel.jpeg`, `images/eqhlas.jpeg`), nama penuh, dan no. pelajar daripada `images/README.txt`.
 4. Masukkan gambar sebenar `text process gambar.png` dan `process docs from data.png` pada slide Text Processing, dan sediakan kotak placeholder yang kemas untuk screenshot Data Scraping supaya saya hanya perlu isi/ganti gambar sahaja.
-5. Sediakan navigasi penuh (arrow keys, progress bar, sidebar index, fullscreen `F`, speaker notes `S`) dan butang `Export PDF` yang menggunakan `@media print` 16:9 bersih (tanpa animasi tersekat) supaya saya boleh terus eksport menjadi `Group 1_CDCS2595E_PROGRESS.pdf`.
+5. Sediakan navigasi penuh (arrow keys, progress bar, sidebar index, fullscreen `F`, speaker notes `S`) dan butang `Export PDF` yang menggunakan `@media print` 16:9 bersih (tanpa animasi tersekat) supaya saya boleh terus eksport menjadi `Group X_CDCS2666A_PROGRESS.pdf`.
 6. Selepas siap, beritahu saya bahagian mana yang masih perlukan screenshot atau maklumat tambahan daripada saya.
 ```
