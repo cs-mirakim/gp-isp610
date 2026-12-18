@@ -4317,13 +4317,13 @@
       function triggerPdfDownload() {
         closeLightbox();
         buildPrintDeck();
-        document.title = 'Group_X_CDCS2666A_PROGRESS';
+        document.title = 'Group 1_CDCS2666A_PROGRESS';
         window.print();
       }
 
       window.addEventListener('beforeprint', () => {
         buildPrintDeck();
-        document.title = 'Group_X_CDCS2666A_PROGRESS';
+        document.title = 'Group 1_CDCS2666A_PROGRESS';
       });
 
       window.addEventListener('afterprint', () => {
